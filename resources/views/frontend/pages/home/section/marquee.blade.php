@@ -15,22 +15,21 @@
     ];
 @endphp
 
-<section class="bg-white py-12">
+<section class="border-y border-neutral-200 bg-gradient-to-r from-brand-50 via-accent-two-50/70 to-accent-one-50 py-10">
     <div class="px-4 sm:px-6 lg:px-8">
-
-        {{-- Heading --}}
-        {{-- <div class="mb-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-aos="fade-up" data-aos-duration="600">
-            <h2 class="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-                Learn from world-class leading universities
-            </h2>
-        </div> --}}
+        <div class="mx-auto mb-6 max-w-7xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-4 py-1 text-[11px] font-bold uppercase tracking-widest text-secondary-500 shadow-theme-xs">
+                <span class="h-2 w-2 rounded-full bg-red-500"></span>
+                Global University Acceptance
+            </span>
+        </div>
 
         <div class="relative space-y-5">
             <div
-                class="absolute left-0 top-0 bottom-0 w-20 sm:w-32 lg:w-40 bg-gradient-to-r from-neutral-50 to-transparent z-20 pointer-events-none">
+                class="absolute left-0 top-0 bottom-0 w-20 sm:w-32 lg:w-40 bg-gradient-to-r from-brand-50 to-transparent z-20 pointer-events-none">
             </div>
             <div
-                class="absolute right-0 top-0 bottom-0 w-20 sm:w-32 lg:w-40 bg-gradient-to-l from-neutral-50 to-transparent z-20 pointer-events-none">
+                class="absolute right-0 top-0 bottom-0 w-20 sm:w-32 lg:w-40 bg-gradient-to-l from-accent-one-50 to-transparent z-20 pointer-events-none">
             </div>
             <div class="w-full overflow-hidden">
                 <div
@@ -38,7 +37,7 @@
                     <div class="flex shrink-0 gap-5 pr-5">
                         @foreach ($universities as $university)
                             <div
-                                class="flex shrink-0 items-center gap-4 px-7 py-6 bg-white rounded-2xl border border-neutral-200 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-brand-500/30 group">
+                                class="flex shrink-0 items-center gap-4 px-7 py-6 bg-white rounded-2xl border border-neutral-200 shadow-theme-xs transition-all duration-300 hover:shadow-theme-lg hover:border-accent-two-400 group">
                                 <div class=" shrink-0 flex items-center justify-center">
                                     <img src="{{ $university['logo'] }}" alt="{{ $university['name'] }}"
                                         class="max-w-full max-h-9.5 w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-110">
@@ -50,7 +49,7 @@
                     <div class="flex shrink-0 gap-5 pr-5" aria-hidden="true">
                         @foreach ($universities as $university)
                             <div
-                                class="flex shrink-0 items-center gap-4 px-7 py-6 bg-white rounded-2xl border border-neutral-200 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-brand-500/30 group">
+                                class="flex shrink-0 items-center gap-4 px-7 py-6 bg-white rounded-2xl border border-neutral-200 shadow-theme-xs transition-all duration-300 hover:shadow-theme-lg hover:border-accent-two-400 group">
                                 <div class=" shrink-0 flex items-center justify-center">
                                     <img src="{{ $university['logo'] }}" alt="{{ $university['name'] }}"
                                         class="max-w-full max-h-9.5 w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-110">

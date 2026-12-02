@@ -1,23 +1,26 @@
-<section x-data="courseTabs()" class="bg-white py-12 md:py-16 lg:py-20">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<section x-data="courseTabs()" class="relative overflow-hidden bg-gradient-to-b from-accent-two-25 via-brand-25/70 to-accent-one-25/50 py-12 md:py-16 lg:py-20">
+    <div class="pointer-events-none absolute -left-24 top-20 h-80 w-80 rounded-full bg-brand-200/25 blur-3xl"></div>
+    <div class="pointer-events-none absolute -right-24 bottom-20 h-80 w-80 rounded-full bg-accent-two-200/25 blur-3xl"></div>
+
+    <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
         {{-- Standardized Section Header --}}
         <div class="mx-auto max-w-3xl text-center mb-12 md:mb-16" data-aos="fade-up" data-aos-duration="800">
             <span
-                class="inline-flex items-center gap-2 rounded-full border border-secondary-200 bg-secondary-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-secondary-700 shadow-xs"
+                class="inline-flex items-center gap-2 rounded-full border border-accent-one-200 bg-accent-one-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-accent-one-800 shadow-xs"
                 data-aos="fade-up" data-aos-duration="600">
                 <span class="relative flex h-2 w-2">
                     <span
-                        class="absolute inline-flex h-full w-full animate-ping rounded-full bg-secondary-500 opacity-60"></span>
-                    <span class="relative inline-flex h-2 w-2 rounded-full bg-secondary-500"></span>
+                        class="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-one-500 opacity-60"></span>
+                    <span class="relative inline-flex h-2 w-2 rounded-full bg-accent-one-500"></span>
                 </span>
                 English Language Courses
             </span>
 
-            <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-brand-950 sm:text-4xl lg:text-5xl"
+            <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-secondary-500 sm:text-4xl lg:text-5xl"
                 data-aos="fade-up" data-aos-duration="800">
                 Choose the Right Course for <span
-                    class="relative inline-block bg-gradient-to-r from-brand-600 via-brand-500 to-secondary-500 bg-clip-text text-transparent">
+                    class="relative inline-block bg-gradient-to-r from-brand-600 via-accent-two-600 to-accent-one-600 bg-clip-text text-transparent">
                     Your Goals
                     <svg class="absolute -bottom-2 left-0 w-full" height="8" viewBox="0 0 120 8" fill="none"
                         preserveAspectRatio="none">
@@ -26,8 +29,9 @@
                         <defs>
                             <linearGradient id="uGradPricing" x1="0" y1="0" x2="120"
                                 y2="0" gradientUnits="userSpaceOnUse">
-                                <stop stop-color="#00b1ee" />
-                                <stop offset="1" stop-color="#155b9d" />
+                                <stop stop-color="var(--color-accent-two-500)" />
+                                <stop offset="0.5" stop-color="var(--color-brand-500)" />
+                                <stop offset="1" stop-color="var(--color-accent-one-500)" />
                             </linearGradient>
                         </defs>
                     </svg>
@@ -46,15 +50,15 @@
         <div class="mb-10 flex justify-center" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150">
 
             <div
-                class="flex max-w-full overflow-x-auto rounded-2xl border border-slate-200 bg-slate-50 p-1.5 shadow-sm">
+                class="flex max-w-full overflow-x-auto rounded-2xl border border-neutral-200 bg-white p-1.5 shadow-theme-sm">
 
                 <template x-for="tab in tabs" :key="tab.id">
 
                     <button type="button" @click="activeTab = tab.id"
                         class="whitespace-nowrap rounded-xl px-5 py-2.5 text-sm font-semibold transition-all duration-300"
                         :class="activeTab === tab.id ?
-                            'bg-brand-950 text-white shadow-md' :
-                            'text-neutral-600 hover:bg-white hover:text-brand-950'"
+                            'bg-gradient-to-r from-secondary-500 to-brand-600 text-white shadow-md' :
+                            'text-neutral-700 hover:bg-brand-50 hover:text-brand-700'"
                         x-text="tab.label"></button>
 
                 </template>
@@ -83,22 +87,31 @@
                         <template x-for="course in tab.courses" :key="course.id">
 
                             <article
-                                class="group relative flex w-full flex-col overflow-hidden rounded-3xl border bg-white transition-all duration-300 hover:-translate-y-1"
+                                class="group relative flex w-full flex-col overflow-hidden rounded-3xl border transition-all duration-300 hover:-translate-y-1"
                                 :class="[
                                     course.featured ?
-                                    'border-brand-600 shadow-xl shadow-brand-100' :
-                                    'border-slate-200 shadow-sm hover:border-brand-200 hover:shadow-xl',
+                                    'border-brand-500 bg-gradient-to-b from-brand-25 via-white to-accent-two-25/60 shadow-theme-xl ring-2 ring-brand-500/15' :
+                                    'border-neutral-200 bg-white shadow-theme-xs hover:border-accent-two-300 hover:shadow-theme-lg',
                                 
                                     tab.courses.length === 1 ?
                                     'max-w-xl' :
                                     'max-w-none'
                                 ]">
 
+                                {{-- Top Color Bar --}}
+                                {{-- <div class="h-1.5 w-full bg-gradient-to-r"
+                                    :class="course.featured ?
+                                        'from-red-500 via-brand-500 to-accent-two-500' :
+                                        (course.id.includes('online') ?
+                                            'from-accent-one-500 to-accent-two-500' :
+                                            'from-accent-two-500 to-brand-500')">
+                                </div> --}}
+
                                 {{-- FEATURED BADGE --}}
                                 <template x-if="course.featured">
 
                                     <div
-                                        class="absolute right-5 top-5 rounded-full bg-brand-600 px-3 py-1 text-xs font-bold text-white">
+                                        class="absolute right-5 top-6 rounded-full bg-gradient-to-r from-red-500 to-red-600 px-3 py-1 text-xs font-bold text-white shadow-md shadow-red-500/25">
                                         Most Popular
                                     </div>
 
@@ -113,13 +126,17 @@
                                         <div>
 
                                             {{-- Course Category --}}
-                                            <p class="mb-2 text-sm font-semibold text-brand-600" x-text="tab.label"></p>
+                                            <span class="mb-2 inline-block rounded-full px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide"
+                                                :class="course.featured ?
+                                                    'bg-brand-100 text-brand-700' :
+                                                    'bg-accent-two-50 text-accent-two-800'"
+                                                x-text="tab.label"></span>
                                             {{-- Course Name --}}
-                                            <h3 class="text-2xl font-bold text-slate-900" x-text="course.name"></h3>
+                                            <h3 class="text-2xl font-bold text-secondary-500" x-text="course.name"></h3>
                                             {{-- Subtitle --}}
                                             <template x-if="course.subtitle">
 
-                                                <p class="mt-1 text-sm font-medium text-slate-500"
+                                                <p class="mt-1 text-sm font-medium text-neutral-600"
                                                     x-text="course.subtitle"></p>
 
                                             </template>
@@ -134,7 +151,10 @@
                                             ">
 
                                             <div
-                                                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand-50 text-brand-600">
+                                                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl"
+                                                :class="course.id.includes('online') ?
+                                                    'bg-accent-one-100 text-accent-one-700' :
+                                                    'bg-accent-two-100 text-accent-two-700'">
 
                                                 <svg class="h-6 w-6" fill="none" stroke="currentColor"
                                                     stroke-width="1.8" viewBox="0 0 24 24">
@@ -157,10 +177,11 @@
                                     {{--  PRICE --}}
                                     <div class="mb-5">
 
-                                        <span class="text-4xl font-extrabold tracking-tight text-slate-900"
+                                        <span class="text-4xl font-extrabold tracking-tight"
+                                            :class="course.featured ? 'text-brand-700' : 'text-secondary-500'"
                                             x-text="course.price"></span>
 
-                                        <span class="ml-1 text-sm text-slate-500">
+                                        <span class="ml-1 text-sm text-neutral-500">
                                             / course
                                         </span>
 
@@ -169,35 +190,37 @@
                                     <div class="mb-4 grid grid-cols-2 gap-3">
 
                                         {{-- Duration --}}
-                                        <div class="rounded-xl px-4 py-2 text-center"
+                                        <div class="rounded-xl border px-4 py-2.5 text-center"
                                             :class="course.featured ?
-                                                'bg-brand-50' :
-                                                'bg-slate-50'">
+                                                'border-brand-200 bg-brand-50/80' :
+                                                'border-neutral-200 bg-accent-two-25'">
 
-                                            <p class="text-xs font-medium"
+                                            <p class="text-[11px] font-semibold uppercase tracking-wider"
                                                 :class="course.featured ?
-                                                    'text-brand-600' :
-                                                    'text-slate-500'">
+                                                    'text-brand-700' :
+                                                    'text-accent-two-700'">
+                                                Duration
                                             </p>
 
-                                            <p class="mt-1 text-sm font-bold text-slate-900" x-text="course.duration">
+                                            <p class="mt-0.5 text-sm font-bold text-neutral-900" x-text="course.duration">
                                             </p>
 
                                         </div>
 
                                         {{-- Classes --}}
-                                        <div class="rounded-xl px-4 py-2 text-center"
+                                        <div class="rounded-xl border px-4 py-2.5 text-center"
                                             :class="course.featured ?
-                                                'bg-brand-50' :
-                                                'bg-slate-50'">
+                                                'border-accent-two-200 bg-accent-two-50/80' :
+                                                'border-neutral-200 bg-accent-one-25'">
 
-                                            <p class="text-xs font-medium"
+                                            <p class="text-[11px] font-semibold uppercase tracking-wider"
                                                 :class="course.featured ?
-                                                    'text-brand-600' :
-                                                    'text-slate-500'">
+                                                    'text-accent-two-800' :
+                                                    'text-accent-one-700'">
+                                                Classes
                                             </p>
 
-                                            <p class="mt-1 text-sm font-bold text-slate-900" x-text="course.classes">
+                                            <p class="mt-0.5 text-sm font-bold text-neutral-900" x-text="course.classes">
                                             </p>
 
                                         </div>
@@ -207,7 +230,7 @@
                                     {{-- FEATURES --}}
                                     <div>
 
-                                        <p class="mb-4 text-sm font-bold text-slate-900"
+                                        <p class="mb-4 text-sm font-bold text-neutral-900"
                                             x-text="
                                                 course.featured
                                                     ? 'Everything in Essential, plus'
@@ -216,7 +239,7 @@
                                         </p>
 
 
-                                        <ul class="space-y-3 text-sm text-slate-600">
+                                        <ul class="space-y-3 text-sm text-neutral-600">
 
                                             <template x-for="feature in course.features" :key="feature">
 
@@ -225,7 +248,7 @@
                                                     <span class="mt-0.5 shrink-0 font-bold"
                                                         :class="course.featured ?
                                                             'text-brand-600' :
-                                                            'text-emerald-500'">
+                                                            'text-accent-one-600'">
                                                         ✓
                                                     </span>
 
@@ -245,15 +268,15 @@
                                 {{-- CTA --}}
                                 <div class="mt-auto border-t p-6"
                                     :class="course.featured ?
-                                        'border-brand-100 bg-brand-50/50' :
-                                        'border-slate-100 bg-slate-50/70'">
+                                        'border-brand-100 bg-brand-50/70' :
+                                        'border-neutral-200 bg-neutral-50'">
 
-                                    <button type="button"
-                                        class="w-full rounded-xl px-5 py-3.5 text-sm font-bold text-white transition"
+                                    <a href="#prospectus"
+                                        class="block w-full rounded-xl px-5 py-3.5 text-center text-sm font-bold text-white transition-all duration-300"
                                         :class="course.featured ?
-                                            'bg-brand-600 shadow-lg shadow-brand-200 hover:bg-brand-700' :
-                                            'bg-slate-900 hover:bg-brand-600'"
-                                        x-text="course.button"></button>
+                                            'bg-gradient-to-r from-brand-600 to-accent-two-600 shadow-lg shadow-brand-500/25 hover:from-brand-700 hover:to-accent-two-700' :
+                                            'bg-secondary-500 hover:bg-brand-600'"
+                                        x-text="course.button"></a>
 
                                 </div>
 
