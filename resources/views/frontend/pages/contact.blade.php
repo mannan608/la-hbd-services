@@ -2,25 +2,29 @@
 
 @section('content')
 
-    <section class="relative overflow-hidden mb-16">
-    <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8"> 
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-25 via-white to-accent-two-25/60 py-10 md:py-16">
+    <div class="pointer-events-none absolute -left-24 top-10 h-80 w-80 rounded-full bg-brand-200/25 blur-3xl"></div>
+    <div class="pointer-events-none absolute -right-24 bottom-10 h-80 w-80 rounded-full bg-accent-two-200/25 blur-3xl"></div>
+
+    <div class="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8"> 
         <!-- Main Content -->
-        <div class="mt-6 grid grid-cols-1 gap-8 md:mt-10 lg:mt-14 lg:grid-cols-[1fr_560px] lg:gap-12">
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_560px] lg:gap-12">
 
             <!-- Left Content -->
             <div class="flex flex-col justify-center">
 
                 <!-- Intro -->
                 <div class="max-w-2xl">
-                    <span class="text-sm font-semibold uppercase tracking-wider text-brand-500">
+                    <span class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-brand-700 shadow-xs">
+                        <span class="h-2 w-2 rounded-full bg-brand-500"></span>
                         Let's Talk
                     </span>
 
-                    <h2 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-4xl">
-                        We’re here to help you.
-                    </h2>
+                    <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-secondary-500 sm:text-4xl lg:text-5xl">
+                        We’re here to <span class="bg-gradient-to-r from-brand-600 via-accent-two-600 to-accent-one-600 bg-clip-text text-transparent">help you.</span>
+                    </h1>
 
-                    <p class="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
+                    <p class="mt-4 text-sm leading-relaxed text-neutral-600 sm:text-base">
                         Whether you have a question about our services, need
                         assistance, or simply want to share your thoughts,
                         feel free to reach out. Our team is ready to listen.
@@ -31,13 +35,13 @@
                 <!-- Contact Information -->
                 <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
 
-                    <!-- Email -->
+                    <!-- Email (Brand) -->
                     <div
-                        class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        class="group rounded-2xl border border-neutral-200 bg-white p-5 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-brand-25/40 hover:shadow-theme-lg">
 
                         <div class="flex items-start gap-4">
                             <div
-                                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700 transition-colors group-hover:bg-brand-600 group-hover:text-white">
                                 
                                 <svg xmlns="http://www.w3.org/2000/svg"
                                     viewBox="0 0 24 24"
@@ -53,11 +57,11 @@
                             </div>
 
                             <div class="min-w-0">
-                                <p class="text-sm font-semibold text-slate-900">
+                                <p class="text-sm font-bold text-secondary-500">
                                     Email Us
                                 </p>
 
-                                <p class="mt-1 break-all text-sm text-slate-500">
+                                <p class="mt-1 break-all text-sm text-neutral-600">
                                     info@hbdlanguageacademy.com
                                 </p>
                             </div>
@@ -65,13 +69,13 @@
                     </div>
 
 
-                    <!-- Phone -->
+                    <!-- Phone (Accent Two) -->
                     <div
-                        class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        class="group rounded-2xl border border-neutral-200 bg-white p-5 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-accent-two-300 hover:bg-accent-two-25/40 hover:shadow-theme-lg">
 
                         <div class="flex items-start gap-4">
                             <div
-                                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent-two-100 text-accent-two-700 transition-colors group-hover:bg-accent-two-600 group-hover:text-white">
 
                                 <svg xmlns="http://www.w3.org/2000/svg"
                                     viewBox="0 0 24 24"
@@ -99,11 +103,11 @@
                             </div>
 
                             <div>
-                                <p class="text-sm font-semibold text-slate-900">
+                                <p class="text-sm font-bold text-secondary-500">
                                     Call Us
                                 </p>
 
-                                <p class="mt-1 text-sm text-slate-500">
+                                <p class="mt-1 text-sm text-neutral-600">
                                   01978-855506
                                 </p>
                             </div>
@@ -111,13 +115,13 @@
                     </div>
 
 
-                    <!-- Location -->
+                    <!-- Location (Accent One) -->
                     <div
-                        class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        class="group rounded-2xl border border-neutral-200 bg-white p-5 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-accent-one-300 hover:bg-accent-one-25/40 hover:shadow-theme-lg">
 
                         <div class="flex items-start gap-4">
                             <div
-                                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent-one-100 text-accent-one-700 transition-colors group-hover:bg-accent-one-600 group-hover:text-white">
 
                                 <svg xmlns="http://www.w3.org/2000/svg"
                                     viewBox="0 0 24 24"
@@ -133,11 +137,11 @@
                             </div>
 
                             <div>
-                                <p class="text-sm font-semibold text-slate-900">
+                                <p class="text-sm font-bold text-secondary-500">
                                     Our Location
                                 </p>
 
-                                <p class="mt-1 text-sm leading-6 text-slate-500">
+                                <p class="mt-1 text-sm leading-6 text-neutral-600">
                                     Standard Center, 27/1, 7th Floor, New Eskaton Road, Dhaka-1000
                                 </p>
                             </div>
@@ -145,13 +149,13 @@
                     </div>
 
 
-                    <!-- Working Hours -->
+                    <!-- Working Hours (Red) -->
                     <div
-                        class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        class="group rounded-2xl border border-neutral-200 bg-white p-5 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-red-300 hover:bg-red-25/40 hover:shadow-theme-lg">
 
                         <div class="flex items-start gap-4">
                             <div
-                                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-red-100 text-red-700 transition-colors group-hover:bg-red-600 group-hover:text-white">
 
                                 <svg xmlns="http://www.w3.org/2000/svg"
                                     viewBox="0 0 24 24"
@@ -167,11 +171,11 @@
                             </div>
 
                             <div>
-                                <p class="text-sm font-semibold text-slate-900">
+                                <p class="text-sm font-bold text-secondary-500">
                                     Working Hours
                                 </p>
 
-                                <p class="mt-1 text-sm leading-6 text-slate-500">
+                                <p class="mt-1 text-sm leading-6 text-neutral-600">
                                     Sat - Thu · 9:00 AM - 5:00 PM
                                 </p>
                             </div>
@@ -183,10 +187,10 @@
 
                 <!-- Bottom Highlight -->
                 <div
-                    class="mt-8 flex items-center gap-4 rounded-2xl border border-brand-500/10 bg-brand-500/5 p-4 lg:p-5">
+                    class="mt-8 flex items-center gap-4 rounded-2xl border border-accent-one-200 bg-gradient-to-r from-accent-one-50 to-brand-50 p-4 lg:p-5">
 
                     <div
-                        class="flex h-8 w-8 md:h-10 md:w-10 lg:h-12 lg:w-12 shrink-0 items-center justify-center rounded-full bg-brand-500 text-white">
+                        class="flex h-10 w-10 lg:h-12 lg:w-12 shrink-0 items-center justify-center rounded-full bg-accent-one-600 text-white shadow-sm">
 
                         <svg xmlns="http://www.w3.org/2000/svg"
                             viewBox="0 0 24 24"
@@ -201,11 +205,11 @@
                     </div>
 
                     <div>
-                        <p class="font-semibold text-slate-900 text-[15px]">
+                        <p class="font-bold text-secondary-500 text-[15px]">
                             We usually respond within 24 hours.
                         </p>
 
-                        <p class="mt-1 text-sm text-slate-500">
+                        <p class="mt-1 text-sm text-neutral-600">
                             Your message matters to us.
                         </p>
                     </div>
@@ -219,16 +223,16 @@
 
                 <!-- Decorative background -->
                 <div
-                    class="absolute -inset-2 -z-10 rounded-[2rem] bg-brand-500/5 blur-xl">
+                    class="absolute -inset-2 -z-10 rounded-[2rem] bg-gradient-to-tr from-brand-500/15 via-accent-two-500/15 to-accent-one-500/15 blur-xl">
                 </div>
 
                 <div
-                    class="rounded-2xl border border-slate-200 bg-white p-5  sm:p-6 lg:p-7">
+                    class="rounded-3xl border border-neutral-200 bg-white p-6 shadow-theme-xl sm:p-7 lg:p-8">
 
                     <!-- Form Header -->
-                    <div class="mb-6">
+                    <div class="mb-6 border-b border-neutral-200 pb-5">
                         <div
-                            class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                            class="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-brand-600 to-accent-two-600 text-white shadow-md shadow-brand-500/25">
 
                             <svg xmlns="http://www.w3.org/2000/svg"
                                 viewBox="0 0 24 24"
@@ -243,11 +247,11 @@
                             </svg>
                         </div>
 
-                        <h2 class="text-xl font-bold text-slate-900 sm:text-2xl">
+                        <h2 class="text-xl font-extrabold text-secondary-500 sm:text-2xl">
                             Any Questions? Ask Us!
                         </h2>
 
-                        <p class="mt-2 text-sm leading-6 text-slate-500">
+                        <p class="mt-2 text-sm leading-6 text-neutral-600">
                             Fill out the form below and we’ll get back to you shortly.
                         </p>
                     </div>

@@ -1,4 +1,4 @@
-    <section aria-label="Why Choose Us" class=" py-20 lg:py-24">
+    <section aria-label="Why Choose Us" class="bg-gradient-to-b from-white via-brand-25/60 to-accent-one-25/50 py-20 lg:py-24">
 
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
@@ -6,20 +6,26 @@
             <div class="mx-auto mb-12 max-w-3xl text-center">
 
                 <span
-                    class="inline-flex rounded-full bg-brand-50 px-4 py-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-brand-600">
+                    class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-4 py-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-brand-700">
+                    <span class="h-2 w-2 rounded-full bg-brand-500"></span>
                     Why We're Different
                 </span>
 
-                <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-secondary-500 sm:text-4xl">
                     Why Choose
-                    <span class="text-brand-500">
+                    <span class="bg-gradient-to-r from-brand-600 via-accent-two-600 to-accent-one-600 bg-clip-text text-transparent">
                         HBD Language Academy?
                     </span>
                 </h2>
 
-                <div class="mx-auto mt-4 h-1 w-14 rounded-full bg-brand-500"></div>
+                <div class="mx-auto mt-4 flex justify-center gap-1.5">
+                    <span class="h-1 w-8 rounded-full bg-brand-500"></span>
+                    <span class="h-1 w-4 rounded-full bg-accent-two-500"></span>
+                    <span class="h-1 w-3 rounded-full bg-accent-one-500"></span>
+                    <span class="h-1 w-2 rounded-full bg-red-500"></span>
+                </div>
 
-                <p class="mt-5 text-sm leading-7 text-slate-600">
+                <p class="mt-5 text-sm leading-7 text-neutral-600">
                     We deliver the quickest, most transparent, and fully accredited pathway to achieving your nationally
                     recognized qualification.
                 </p>
@@ -28,6 +34,29 @@
 
 
             @php
+                $benefitThemes = [
+                    [
+                        'card' => 'hover:border-brand-300 hover:bg-brand-25/40',
+                        'icon' => 'bg-brand-100 text-brand-700 group-hover:bg-brand-600 group-hover:text-white',
+                        'line' => 'bg-brand-500',
+                    ],
+                    [
+                        'card' => 'hover:border-accent-two-300 hover:bg-accent-two-25/40',
+                        'icon' => 'bg-accent-two-100 text-accent-two-700 group-hover:bg-accent-two-600 group-hover:text-white',
+                        'line' => 'bg-accent-two-500',
+                    ],
+                    [
+                        'card' => 'hover:border-accent-one-300 hover:bg-accent-one-25/40',
+                        'icon' => 'bg-accent-one-100 text-accent-one-700 group-hover:bg-accent-one-600 group-hover:text-white',
+                        'line' => 'bg-accent-one-500',
+                    ],
+                    [
+                        'card' => 'hover:border-red-300 hover:bg-red-25/40',
+                        'icon' => 'bg-red-100 text-red-700 group-hover:bg-red-600 group-hover:text-white',
+                        'line' => 'bg-red-500',
+                    ],
+                ];
+
                 $benefits = [
                     [
                         'title' => 'Swift and Stellar',
@@ -92,10 +121,13 @@
             <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
 
                 @foreach ($benefits as $benefit)
+                    @php
+                        $theme = $benefitThemes[$loop->index % count($benefitThemes)];
+                    @endphp
                     <article
-                        class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-md">
+                        class="group rounded-2xl border border-neutral-200 bg-white p-6 shadow-theme-xs transition duration-300 hover:-translate-y-1 hover:shadow-theme-lg {{ $theme['card'] }}">
 
-                        <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50 text-brand-500">
+                        <div class="flex h-12 w-12 items-center justify-center rounded-xl transition-colors {{ $theme['icon'] }}">
 
                             <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 {!! $benefit['icon'] !!}
@@ -103,15 +135,15 @@
 
                         </div>
 
-                        <h3 class="mt-5 text-base font-extrabold text-slate-900">
+                        <h3 class="mt-5 text-base font-extrabold text-secondary-500">
                             {{ $benefit['title'] }}
                         </h3>
 
-                        <p class="mt-2 text-xs leading-6 text-slate-600">
+                        <p class="mt-2 text-xs leading-6 text-neutral-600">
                             {{ $benefit['text'] }}
                         </p>
 
-                        <div class="mt-5 h-0.5 w-8 rounded-full bg-brand-500"></div>
+                        <div class="mt-5 h-0.5 w-8 rounded-full {{ $theme['line'] }}"></div>
 
                     </article>
                 @endforeach

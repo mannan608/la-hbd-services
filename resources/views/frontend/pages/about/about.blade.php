@@ -1,20 +1,23 @@
 @extends('frontend.layouts.app')
 
 @section('content')
-    <section class="relative overflow-hidden bg-brand-25">
-        {{-- Existing mesh background utility --}}
-        <div class="absolute inset-0 mesh-background"></div>
+    <section class="relative overflow-hidden bg-gradient-to-br from-secondary-500 via-brand-950 to-brand-900 py-14 md:py-20">
+        <div class="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-accent-two-500/20 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 right-0 h-80 w-80 rounded-full bg-accent-one-500/15 blur-3xl"></div>
 
-        <div class="relative mx-auto w-full max-w-7xl px-4 py-10 sm:px-6 md:py-14 lg:px-8 lg:py-20">
-            <!-- Course Title -->
+        <div class="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="max-w-4xl">
+                <span class="mb-4 inline-flex items-center gap-2 rounded-full border border-accent-two-400/35 bg-accent-two-500/15 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-accent-two-200 backdrop-blur-md">
+                    <span class="h-2 w-2 rounded-full bg-accent-one-400"></span>
+                    Who We Are
+                </span>
 
                 <h1
-                    class="mb-5 font-heading text-3xl font-bold leading-[1.05] tracking-tight text-neutral-950 sm:text-4xl lg:text-5xl">
-                    About HBD Language Academy
+                    class="mb-5 font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-4xl lg:text-5xl">
+                    About <span class="bg-gradient-to-r from-accent-two-300 via-white to-accent-one-300 bg-clip-text text-transparent">HBD Language Academy</span>
                 </h1>
 
-                <p class="max-w-2xl text-sm leading-7 text-neutral-600 sm:text-base">
+                <p class="max-w-2xl text-sm leading-7 text-neutral-200 sm:text-base">
                     Helping you achieve higher scores and brighter global opportunities.
                 </p>
 
@@ -25,21 +28,24 @@
     @include('frontend.pages.about.section')
 
     <!-- OUR MISSION ,Vision AND VALUES -->
-    <section class="relative overflow-hidden py-16 sm:py-20 lg:py-24">
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-25 via-white to-accent-two-25/60 py-16 sm:py-20 lg:py-24">
+        <div class="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full bg-brand-200/25 blur-3xl"></div>
+        <div class="pointer-events-none absolute -right-24 bottom-16 h-72 w-72 rounded-full bg-accent-one-200/25 blur-3xl"></div>
+
         <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             {{-- Section Heading --}}
             <div class="mx-auto mb-10 max-w-2xl text-center sm:mb-14">
                 <div
-                    class="mb-4 inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white px-3.5 py-1.5 text-xs font-semibold uppercase tracking-widest text-brand-600 shadow-sm">
-                    <span class="h-1.5 w-1.5 rounded-full bg-brand-500"></span>
+                    class="mb-4 inline-flex items-center gap-2 rounded-full border border-accent-two-200 bg-accent-two-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-accent-two-800 shadow-xs">
+                    <span class="h-2 w-2 rounded-full bg-accent-two-500"></span>
                     Our Mission & Vision
                 </div>
 
-                <h2 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
-                    What We Stand For
+                <h2 class="text-3xl font-extrabold tracking-tight text-secondary-500 sm:text-4xl lg:text-5xl">
+                    What We <span class="bg-gradient-to-r from-brand-600 via-accent-two-600 to-accent-one-600 bg-clip-text text-transparent">Stand For</span>
                 </h2>
 
-                <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-500 sm:text-base">
+                <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-neutral-600 sm:text-base">
                     Everything we do is guided by a clear purpose, a shared vision,
                     and values that put our learners first.
                 </p>
@@ -50,12 +56,7 @@
             <div class="grid grid-cols-1 gap-5 md:grid-cols-3 lg:gap-6">
                 {{-- Mission --}}
                 <article
-                    class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-xl sm:p-8">
-
-                    {{-- Background Glow --}}
-                    <div
-                        class="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-brand-50 opacity-0 blur-3xl transition-opacity duration-300 group-hover:opacity-100">
-                    </div>
+                    class="group relative overflow-hidden rounded-3xl border border-neutral-200 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-brand-25/40 hover:shadow-theme-xl sm:p-8">
 
                     <div class="relative">
 
@@ -63,7 +64,7 @@
                         <div class="flex items-start justify-between">
 
                             <div
-                                class="flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 transition-all duration-300 group-hover:scale-105 group-hover:bg-brand-600 group-hover:text-white">
+                                class="flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-100 text-brand-700 transition-all duration-300 group-hover:scale-105 group-hover:bg-brand-600 group-hover:text-white">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                     stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
                                     class="h-7 w-7">
@@ -74,7 +75,7 @@
                             </div>
 
                             <span
-                                class="font-mono text-4xl font-black text-slate-100 transition-colors duration-300 group-hover:text-brand-50">
+                                class="font-mono text-4xl font-black text-brand-100 transition-colors duration-300 group-hover:text-brand-200">
                                 01
                             </span>
 
@@ -87,11 +88,11 @@
                                 Our Purpose
                             </p>
 
-                            <h3 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                            <h3 class="mt-2 text-2xl font-bold tracking-tight text-secondary-500 sm:text-3xl">
                                 Mission
                             </h3>
 
-                            <p class="mt-4 text-sm leading-7 text-slate-600 sm:text-base">
+                            <p class="mt-4 text-sm leading-7 text-neutral-600 sm:text-base">
                                 We help students achieve their academic and career goals through quality English education,
                                 practical learning, and dedicated guidance.
                             </p>
@@ -100,9 +101,9 @@
 
 
                         {{-- Bottom Line --}}
-                        <div class="mt-8 flex items-center gap-2 text-xs font-semibold text-slate-400">
+                        <div class="mt-8 flex items-center gap-2 text-xs font-semibold text-neutral-500">
                             <span
-                                class="h-px w-8 bg-brand-200 transition-all duration-300 group-hover:w-12 group-hover:bg-brand-500"></span>
+                                class="h-0.5 w-8 bg-brand-300 transition-all duration-300 group-hover:w-12 group-hover:bg-brand-600"></span>
                             Purpose driven
                         </div>
 
@@ -112,11 +113,7 @@
 
                 {{-- Vision --}}
                 <article
-                    class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-200 hover:shadow-xl sm:p-8">
-                    {{-- Background Glow --}}
-                    <div
-                        class="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-sky-50 opacity-0 blur-3xl transition-opacity duration-300 group-hover:opacity-100">
-                    </div>
+                    class="group relative overflow-hidden rounded-3xl border border-neutral-200 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-accent-two-300 hover:bg-accent-two-25/40 hover:shadow-theme-xl sm:p-8">
 
                     <div class="relative">
 
@@ -124,7 +121,7 @@
                         <div class="flex items-start justify-between">
 
                             <div
-                                class="flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-50 text-sky-600 ring-1 ring-sky-100 transition-all duration-300 group-hover:scale-105 group-hover:bg-sky-600 group-hover:text-white">
+                                class="flex h-14 w-14 items-center justify-center rounded-2xl bg-accent-two-100 text-accent-two-700 transition-all duration-300 group-hover:scale-105 group-hover:bg-accent-two-600 group-hover:text-white">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                     stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
                                     class="h-7 w-7">
@@ -138,7 +135,7 @@
                             </div>
 
                             <span
-                                class="font-mono text-4xl font-black text-slate-100 transition-colors duration-300 group-hover:text-sky-50">
+                                class="font-mono text-4xl font-black text-accent-two-100 transition-colors duration-300 group-hover:text-accent-two-200">
                                 02
                             </span>
 
@@ -147,15 +144,15 @@
                         {{-- Content --}}
                         <div class="mt-8">
 
-                            <p class="text-xs font-bold uppercase tracking-widest text-sky-600">
+                            <p class="text-xs font-bold uppercase tracking-widest text-accent-two-700">
                                 Where We're Going
                             </p>
 
-                            <h3 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                            <h3 class="mt-2 text-2xl font-bold tracking-tight text-secondary-500 sm:text-3xl">
                                 Vision
                             </h3>
 
-                            <p class="mt-4 text-sm leading-7 text-slate-600 sm:text-base">
+                            <p class="mt-4 text-sm leading-7 text-neutral-600 sm:text-base">
                                 We aim to empower individuals with the English skills, confidence, and knowledge they need
                                 to build brighter futures and succeed globally.
                             </p>
@@ -164,9 +161,9 @@
 
 
                         {{-- Bottom Line --}}
-                        <div class="mt-8 flex items-center gap-2 text-xs font-semibold text-slate-400">
+                        <div class="mt-8 flex items-center gap-2 text-xs font-semibold text-neutral-500">
                             <span
-                                class="h-px w-8 bg-sky-200 transition-all duration-300 group-hover:w-12 group-hover:bg-sky-500"></span>
+                                class="h-0.5 w-8 bg-accent-two-300 transition-all duration-300 group-hover:w-12 group-hover:bg-accent-two-600"></span>
                             Future focused
                         </div>
 
@@ -176,11 +173,7 @@
 
                 {{-- Values --}}
                 <article
-                    class="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-emerald-200 hover:shadow-xl sm:p-8">
-                    {{-- Background Glow --}}
-                    <div
-                        class="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-emerald-50 opacity-0 blur-3xl transition-opacity duration-300 group-hover:opacity-100">
-                    </div>
+                    class="group relative overflow-hidden rounded-3xl border border-neutral-200 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-accent-one-300 hover:bg-accent-one-25/40 hover:shadow-theme-xl sm:p-8">
 
                     <div class="relative">
 
@@ -188,7 +181,7 @@
                         <div class="flex items-start justify-between">
 
                             <div
-                                class="flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600 ring-1 ring-emerald-100 transition-all duration-300 group-hover:scale-105 group-hover:bg-emerald-600 group-hover:text-white">
+                                class="flex h-14 w-14 items-center justify-center rounded-2xl bg-accent-one-100 text-accent-one-700 transition-all duration-300 group-hover:scale-105 group-hover:bg-accent-one-600 group-hover:text-white">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                     stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
                                     class="h-7 w-7">
@@ -200,7 +193,7 @@
                             </div>
 
                             <span
-                                class="font-mono text-4xl font-black text-slate-100 transition-colors duration-300 group-hover:text-emerald-50">
+                                class="font-mono text-4xl font-black text-accent-one-100 transition-colors duration-300 group-hover:text-accent-one-200">
                                 03
                             </span>
 
@@ -210,15 +203,15 @@
                         {{-- Content --}}
                         <div class="mt-8">
 
-                            <p class="text-xs font-bold uppercase tracking-widest text-emerald-600">
+                            <p class="text-xs font-bold uppercase tracking-widest text-accent-one-700">
                                 What Guides Us
                             </p>
 
-                            <h3 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+                            <h3 class="mt-2 text-2xl font-bold tracking-tight text-secondary-500 sm:text-3xl">
                                 Values
                             </h3>
 
-                            <p class="mt-4 text-sm leading-7 text-slate-600 sm:text-base">
+                            <p class="mt-4 text-sm leading-7 text-neutral-600 sm:text-base">
                                 We believe in personalized learning, quality education, integrity, and continuous
                                 improvement, helping every learner reach their full potential.
                             </p>
@@ -227,9 +220,9 @@
 
 
                         {{-- Bottom Line --}}
-                        <div class="mt-8 flex items-center gap-2 text-xs font-semibold text-slate-400">
+                        <div class="mt-8 flex items-center gap-2 text-xs font-semibold text-neutral-500">
                             <span
-                                class="h-px w-8 bg-emerald-200 transition-all duration-300 group-hover:w-12 group-hover:bg-emerald-500"></span>
+                                class="h-0.5 w-8 bg-accent-one-300 transition-all duration-300 group-hover:w-12 group-hover:bg-accent-one-600"></span>
                             Learner first
                         </div>
 
@@ -242,22 +235,22 @@
 
     </section>
 
-    <section class="bg-white py-16 sm:py-20 lg:py-24">
-        <div class="max-w-7xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+    <section class="bg-gradient-to-b from-accent-two-25/60 via-white to-brand-25/60 py-16 sm:py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            <header class="mx-auto max-w-2xl px-4 mb-12 text-center ">
+            <header class="mx-auto max-w-2xl px-4 mb-12 text-center">
 
                 <div
-                    class="mb-4 inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white px-3.5 py-1.5 text-xs font-semibold uppercase tracking-widest text-brand-600 shadow-sm">
-                    <span class="h-1.5 w-1.5 rounded-full bg-brand-500"></span>
+                    class="mb-4 inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-red-700 shadow-xs">
+                    <span class="h-2 w-2 rounded-full bg-red-500"></span>
                     Our commitment
                 </div>
 
                 <!-- Main Heading -->
-                <h1
-                    class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 md:text-4xl lg:text-5xl uppercase">
-                    Our promises to you
-                </h1>
+                <h2
+                    class="text-2xl sm:text-3xl font-extrabold tracking-tight text-secondary-500 md:text-4xl lg:text-5xl uppercase">
+                    Our promises <span class="bg-gradient-to-r from-brand-600 via-accent-two-600 to-red-600 bg-clip-text text-transparent">to you</span>
+                </h2>
 
                 <!-- Subheading Description -->
                 <p
@@ -270,20 +263,20 @@
 
                 {{-- Image --}}
                 <div class="lg:col-span-6">
-                    <div class="group relative overflow-hidden rounded-[1.5rem]">
+                    <div class="group relative overflow-hidden rounded-[1.5rem] border border-neutral-200 shadow-theme-lg">
                         <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1000&q=80"
                             alt="Consultation Meeting"
                             class="h-[320px] w-full object-cover transition duration-700 group-hover:scale-105 sm:h-[380px]" />
 
                         {{-- Image Overlay --}}
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/50 via-transparent to-transparent">
+                        <div class="absolute inset-0 bg-gradient-to-t from-secondary-500/70 via-transparent to-transparent">
                         </div>
 
                         {{-- Image Caption --}}
                         <div class="absolute bottom-5 left-5 right-5">
                             <div
-                                class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-medium text-white backdrop-blur-md">
-                                <span class="h-2 w-2 rounded-full bg-brand-400"></span>
+                                class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-secondary-500/75 px-4 py-2 text-sm font-medium text-white backdrop-blur-md">
+                                <span class="h-2 w-2 rounded-full bg-accent-one-400"></span>
                                 Your journey, our commitment
                             </div>
                         </div>
@@ -295,64 +288,64 @@
                     <!-- 2x2 Feature Grid -->
                     <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
 
-                        <!-- Feature 1 -->
-                        <div class="group rounded-3xl border border-neutral-200/90 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-theme-lg"
+                        <!-- Feature 1 (Brand) -->
+                        <div class="group rounded-3xl border border-neutral-200 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-brand-25/50 hover:shadow-theme-lg"
                             data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
-                            <div class="flex items-center gap-2">
+                            <div class="flex items-center gap-3">
                                 <div
-                                    class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-50 text-brand-600 transition-colors group-hover:bg-brand-600 group-hover:text-white">
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand-100 text-brand-700 transition-colors group-hover:bg-brand-600 group-hover:text-white">
                                     <span class="material-symbols-outlined text-2xl">workspace_premium</span>
                                 </div>
-                                <h4 class="text-base font-bold text-neutral-900"> Expert Trainers</h4>
+                                <h4 class="text-base font-bold text-secondary-500">Expert Trainers</h4>
                             </div>
 
-                            <p class="mt-1 text-sm leading-relaxed text-neutral-600">
+                            <p class="mt-3 text-sm leading-relaxed text-neutral-600">
                                 Supported by 10,000+ students as the most reliable source for authentic IELTS and PTE score
                                 acceleration.
                             </p>
                         </div>
 
-                        <!-- Feature 2 -->
-                        <div class="group rounded-3xl border border-neutral-200/90 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-secondary-300 hover:shadow-theme-lg"
+                        <!-- Feature 2 (Accent Two) -->
+                        <div class="group rounded-3xl border border-neutral-200 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-accent-two-300 hover:bg-accent-two-25/50 hover:shadow-theme-lg"
                             data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
-                            <div class="flex items-center gap-2">
-                            <div
-                                class="flex h-12 w-12 items-center justify-center rounded-2xl bg-secondary-50 text-secondary-600 transition-colors group-hover:bg-secondary-500 group-hover:text-white">
-                                <span class="material-symbols-outlined text-2xl">assignment_turned_in</span>
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-accent-two-100 text-accent-two-700 transition-colors group-hover:bg-accent-two-600 group-hover:text-white">
+                                    <span class="material-symbols-outlined text-2xl">assignment_turned_in</span>
+                                </div>
+                                <h4 class="text-base font-bold text-secondary-500">Realistic Mock Tests</h4>
                             </div>
-                            <h4 class="text-base font-bold text-neutral-900">Realistic Mock Tests</h4>
-                            </div>
-                            <p class="mt-1 text-sm leading-relaxed text-neutral-600">
+                            <p class="mt-3 text-sm leading-relaxed text-neutral-600">
                                 Computer-based practice, real exam simulations, and regular mock tests to build confidence and improve performance.
                             </p>
                         </div>
 
-                        <!-- Feature 3 -->
-                        <div class="group rounded-3xl border border-neutral-200/90 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-theme-lg"
+                        <!-- Feature 3 (Accent One) -->
+                        <div class="group rounded-3xl border border-neutral-200 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-accent-one-300 hover:bg-accent-one-25/50 hover:shadow-theme-lg"
                             data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
-                            <div class="flex items-center gap-2">
-                            <div
-                                class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-50 text-brand-600 transition-colors group-hover:bg-brand-600 group-hover:text-white">
-                                <span class="material-symbols-outlined text-2xl">schedule</span>
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-accent-one-100 text-accent-one-700 transition-colors group-hover:bg-accent-one-600 group-hover:text-white">
+                                    <span class="material-symbols-outlined text-2xl">schedule</span>
+                                </div>
+                                <h4 class="text-base font-bold text-secondary-500">Student Success</h4>
                             </div>
-                            <h4 class="text-base font-bold text-neutral-900">Student Success</h4>
-                            </div>
-                            <p class="mt-1 text-sm leading-relaxed text-neutral-600">
+                            <p class="mt-3 text-sm leading-relaxed text-neutral-600">
                                 A results-driven approach focused on helping students achieve their target scores and reach their global education and career goals.
                             </p>
                         </div>
 
-                        <!-- Feature 4 -->
-                        <div class="group rounded-3xl border border-neutral-200/90 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-secondary-300 hover:shadow-theme-lg"
+                        <!-- Feature 4 (Red) -->
+                        <div class="group rounded-3xl border border-neutral-200 bg-white p-6 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-red-300 hover:bg-red-25/50 hover:shadow-theme-lg"
                             data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
-                            <div class="flex items-center gap-2">
-                            <div
-                                class="flex h-12 w-12 items-center justify-center rounded-2xl bg-secondary-50 text-secondary-600 transition-colors group-hover:bg-secondary-500 group-hover:text-white">
-                                <span class="material-symbols-outlined text-2xl">menu_book</span>
+                            <div class="flex items-center gap-3">
+                                <div
+                                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-red-100 text-red-700 transition-colors group-hover:bg-red-600 group-hover:text-white">
+                                    <span class="material-symbols-outlined text-2xl">menu_book</span>
+                                </div>
+                                <h4 class="text-base font-bold text-secondary-500">Resources</h4>
                             </div>
-                            <h4 class="text-base font-bold text-neutral-900">Resources</h4>
-                            </div>
-                            <p class="mt-1 text-sm leading-relaxed text-neutral-600">
+                            <p class="mt-3 text-sm leading-relaxed text-neutral-600">
                                 Exclusive access to premium IELTS preparation ebooks, vocabulary builders, and advanced
                                 grammar materials.
                             </p>

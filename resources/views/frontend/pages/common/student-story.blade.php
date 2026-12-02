@@ -105,7 +105,6 @@
     cardTheme(idx) {
         const themes = [
             {
-                bar: 'from-brand-500 to-accent-two-500',
                 badge: 'bg-brand-50 text-brand-700 border border-brand-200',
                 ring: 'ring-brand-500/25',
                 hover: 'hover:border-brand-300',
@@ -113,7 +112,6 @@
                 footer: 'text-brand-600'
             },
             {
-                bar: 'from-accent-two-500 to-accent-one-500',
                 badge: 'bg-accent-two-50 text-accent-two-800 border border-accent-two-200',
                 ring: 'ring-accent-two-500/25',
                 hover: 'hover:border-accent-two-300',
@@ -121,7 +119,6 @@
                 footer: 'text-accent-two-700'
             },
             {
-                bar: 'from-accent-one-500 to-brand-500',
                 badge: 'bg-accent-one-50 text-accent-one-800 border border-accent-one-200',
                 ring: 'ring-accent-one-500/25',
                 hover: 'hover:border-accent-one-300',
@@ -129,7 +126,6 @@
                 footer: 'text-accent-one-700'
             },
             {
-                bar: 'from-red-500 to-brand-500',
                 badge: 'bg-red-50 text-red-700 border border-red-200',
                 ring: 'ring-red-500/25',
                 hover: 'hover:border-red-300',
@@ -306,7 +302,6 @@
         class="fixed inset-0 z-50 flex items-center justify-center bg-neutral-950/60 p-4 backdrop-blur-sm" x-cloak>
         <div @click.away="activeModal = null"
             class="relative w-full max-w-lg overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-2xl">
-            <div class="h-1.5 w-full bg-gradient-to-r from-brand-500 via-accent-two-500 to-accent-one-500"></div>
             <div class="relative p-6 sm:p-8">
                 <button @click="activeModal = null"
                     class="absolute right-5 top-5 rounded-md flex items-center justify-center bg-neutral-100 p-1 text-neutral-600 hover:bg-neutral-200">

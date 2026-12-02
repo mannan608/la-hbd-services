@@ -2,28 +2,24 @@
     $courseThemes = [
         [
             'card' => 'hover:border-brand-300 hover:bg-brand-25/40',
-            'bar' => 'from-brand-500 to-accent-two-500',
             'badge' => 'bg-brand-600 shadow-brand-600/30',
             'title' => 'group-hover:text-brand-600',
             'button' => 'border-brand-500 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white focus:ring-brand-500/20',
         ],
         [
             'card' => 'hover:border-accent-two-300 hover:bg-accent-two-25/40',
-            'bar' => 'from-accent-two-500 to-accent-one-500',
             'badge' => 'bg-accent-two-700 shadow-accent-two-700/30',
             'title' => 'group-hover:text-accent-two-700',
             'button' => 'border-accent-two-600 bg-accent-two-50 text-accent-two-800 hover:bg-accent-two-700 hover:text-white focus:ring-accent-two-500/20',
         ],
         [
             'card' => 'hover:border-accent-one-300 hover:bg-accent-one-25/40',
-            'bar' => 'from-accent-one-500 to-brand-500',
             'badge' => 'bg-accent-one-700 shadow-accent-one-700/30',
             'title' => 'group-hover:text-accent-one-700',
             'button' => 'border-accent-one-600 bg-accent-one-50 text-accent-one-800 hover:bg-accent-one-700 hover:text-white focus:ring-accent-one-500/20',
         ],
         [
             'card' => 'hover:border-red-300 hover:bg-red-25/40',
-            'bar' => 'from-red-500 to-brand-500',
             'badge' => 'bg-red-600 shadow-red-600/30',
             'title' => 'group-hover:text-red-600',
             'button' => 'border-red-500 bg-red-50 text-red-700 hover:bg-red-600 hover:text-white focus:ring-red-500/20',
