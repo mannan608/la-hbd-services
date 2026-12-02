@@ -51,7 +51,7 @@
   --color-white: #ffffff;
   --color-black: #101828;
 
- --color-brand-25:  #f5f9fe;
+  --color-brand-25:  #f5f9fe;
   --color-brand-50:  #eef5fc;
   --color-brand-100: #d7e7f7;
   --color-brand-200: #b8d3ef;
@@ -64,21 +64,47 @@
   --color-brand-900: #0a3053;
   --color-brand-950: #061d34;
 
-/* Base color: #00b1ee */
+/* --#182F5A */
+--color-secondary-500: #182F5A;
 
---color-secondary-25:  #f5fcff;
---color-secondary-50:  #ebf9fe;
---color-secondary-100: #d6f2fc;
---color-secondary-200: #afe5f9;
---color-secondary-300: #7bd5f5;
---color-secondary-400: #3fc3f1;
---color-secondary-500: #00b1ee;
---color-secondary-600: #0098d0;
---color-secondary-700: #007eae;
---color-secondary-800: #00658c;
---color-secondary-900: #004d6b;
---color-secondary-950: #003448;
+--color-accent-one-25:  #f7fcf3;
+--color-accent-one-50:  #f0f9e9;
+--color-accent-one-100: #e0f1d2;
+--color-accent-one-200: #c6e5ad;
+--color-accent-one-300: #a7d77f;
+--color-accent-one-400: #89ca5c;
+--color-accent-one-500: #70bf47;
+--color-accent-one-600: #5da638;
+--color-accent-one-700: #4a842e;
+--color-accent-one-800: #3c6929;
+--color-accent-one-900: #325625;
+--color-accent-one-950: #192f10;
 
+--color-accent-two-25:  #f4fcff;
+--color-accent-two-50:  #e9f8fd;
+--color-accent-two-100: #d0f0fa;
+--color-accent-two-200: #a8e3f5;
+--color-accent-two-300: #78d3ee;
+--color-accent-two-400: #4cc2e7;
+--color-accent-two-500: #2ab2e0;
+--color-accent-two-600: #1595c2;
+--color-accent-two-700: #14799d;
+--color-accent-two-800: #176481;
+--color-accent-two-900: #19536b;
+--color-accent-two-950: #0d3548;
+
+--color-red-25:  #fff7f7;
+--color-red-50:  #fff0f0;
+--color-red-100: #ffdddd;
+--color-red-200: #ffc0c2;
+--color-red-300: #ff969a;
+--color-red-400: #f85c64;
+--color-red-500: #eb1d26;
+--color-red-600: #d9141e;
+--color-red-700: #b51019;
+--color-red-800: #95131a;
+--color-red-900: #7c171d;
+--color-red-950: #45070b;
 
 
   --color-blue-light-25: #f5fbff;
