@@ -1,4 +1,5 @@
 
+    <div x-data="{ bookingOpen: false }">
     <header class="fixed top-0 left-0 w-full z-50 border-0 bg-white backdrop-blur-md dark:bg-neutral-900/95">
 
         <nav class="max-w-7xl mx-auto px-5 lg:px-8">
@@ -127,13 +128,13 @@
                         Online Programs
                     </a>
                     {{-- Blog --}}
-                    <a href="{{ route('blogs') }}"
+                    {{-- <a href="{{ route('blogs') }}"
                         class="relative font-medium transition-all duration-300
                         {{ request()->routeIs('blogs') ? 'text-brand-600 font-medium after:w-full' : 'text-neutral-600 hover:text-brand-600 after:w-0 hover:after:w-full' }}
                         after:absolute after:left-0 after:-bottom-1.5
                         after:h-0.5 after:bg-brand-600 after:transition-all after:duration-300">
                         Blog
-                    </a>
+                    </a> --}}
 
                     {{-- contact --}}
                     <a href="{{ route('contact') }}"
@@ -148,10 +149,10 @@
                 </div>
 
                 <div class="flex items-center gap-4 lg:gap-6">
-                    <a href="#"
+                    <button type="button" @click="bookingOpen = true"
                         class="hidden md:flex text-sm uppercase bg-white text-brand-500 px-4 py-2 lg:px-6 lg:py-2.5 border border-brand-500 rounded-lg font-medium hover:bg-brand-600 hover:text-white transition">
                         Free Book Now
-                    </a>
+                    </button>
                 </div>
             </div>
 
@@ -169,14 +170,22 @@
                 <a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">Contact Us</a>
 
                 <div class="flex items-center justify-between mt-6">
-                    <a href="#"
+                    <button type="button" @click="bookingOpen = true"
                         class="text-sm uppercase bg-brand-600 text-white px-4 py-2 lg:px-6 lg:py-2.5 rounded-lg font-medium hover:bg-brand-600 transition">
                         Free Book Now
-                    </a>
+                    </button>
                 </div>
             </div>
         </div>
     </header>
+    <x-ui.modal x-model="bookingOpen" :is-open="$errors->any()" class="max-w-xl p-6 sm:p-8">
+        <form action="{{ route('contact.store') }}" method="POST" class="space-y-5">
+            @csrf
+           
+                 @include('frontend.pages.form.booking-form')         
+        </form>
+    </x-ui.modal>
+    </div>
     <script>
         const menuBtn = document.getElementById('menuBtn');
         const mobileMenu = document.getElementById('mobileMenu');

@@ -15,7 +15,7 @@
         });
     }
 }" x-modelable="open" x-show="open" x-cloak @keydown.escape.window="open = false"
-    class="modal fixed inset-0 z-99999 flex items-center justify-center overflow-y-auto p-5"
+    class="modal fixed inset-0 z-[10000] flex items-center justify-center overflow-y-auto p-5"
     {{ $attributes->except('class') }}>
 
     <!-- Backdrop -->
