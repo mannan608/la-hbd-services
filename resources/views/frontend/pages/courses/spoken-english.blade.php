@@ -323,227 +323,353 @@
         </div>
     </section>
 
-    <section class="bg-gradient-to-b from-accent-two-25/50 to-brand-25/60 py-10 pb-16">
-    <div class="max-w-7xl mx-auto space-y-12 px-4 md:px-6 lg:px-8">
+ <section class="bg-white py-10 pb-16">
+        <div class="max-w-7xl mx-auto space-y-12 px-4 md:px-6 lg:px-8">
 
-        {{-- SECTION 1: TYPES OF IELTS TEST --}}
-        <div>
-            <div class="mb-6">             
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-secondary-500 tracking-tight mt-2">
-                    Types of <span class="bg-gradient-to-r from-brand-600 to-accent-two-600 bg-clip-text text-transparent">IELTS Test</span>
-                </h2>
-                <p class="text-sm text-neutral-600 mt-1">
-                    Select the test path aligned with your international goals.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                
-                {{-- Academic Test Card --}}
-                <div class="group relative rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-brand-25/30 hover:shadow-theme-xl flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            {{-- Lucide Icon: GraduationCap --}}
-                            <div class="w-12 h-12 rounded-2xl bg-brand-100 flex items-center justify-center text-brand-700 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 10v6M2 10l10-5 10 5-10 5z"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-                            </div>
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded-md border border-brand-200">
-                                Academic Option
-                            </span>
-                        </div>
-                        <h3 class="text-xl font-bold text-secondary-500 group-hover:text-brand-600 transition-colors">
-                            Academic Test
-                        </h3>
-                        <p class="text-sm text-neutral-600 leading-relaxed mt-2">
-                            This option is designed for students aspiring to pursue education in international academic institutions.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-neutral-200 flex items-center justify-between text-xs font-medium text-neutral-600">
-                        <span>Academic Reading &amp; Writing</span>
-                        <span class="text-brand-600 font-bold group-hover:underline inline-flex items-center gap-1">
-                            Higher Education
-                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
-                        </span>
-                    </div>
-                </div>
-
-                {{-- General Training Test Card --}}
-                <div class="group relative rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-accent-two-300 hover:bg-accent-two-25/30 hover:shadow-theme-xl flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            {{-- Lucide Icon: Briefcase --}}
-                            <div class="w-12 h-12 rounded-2xl bg-accent-two-100 flex items-center justify-center text-accent-two-700 group-hover:bg-accent-two-600 group-hover:text-white transition-colors duration-300">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-                            </div>
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-accent-two-800 bg-accent-two-50 px-2.5 py-1 rounded-md border border-accent-two-200">
-                                General Option
-                            </span>
-                        </div>
-                        <h3 class="text-xl font-bold text-secondary-500 group-hover:text-accent-two-700 transition-colors">
-                            General Training Test
-                        </h3>
-                        <p class="text-sm text-neutral-600 leading-relaxed mt-2">
-                            On the other hand, this test is the preferred choice for individuals seeking employment or opportunities to work in international settings.
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-neutral-200 flex items-center justify-between text-xs font-medium text-neutral-600">
-                        <span>General Reading &amp; Writing</span>
-                        <span class="text-accent-two-700 font-bold group-hover:underline inline-flex items-center gap-1">
-                            Work &amp; Migration
-                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
-                        </span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-
-
-        {{-- SECTION 2: IELTS TEST FORMAT --}}
-        <div class="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 lg:p-10 shadow-theme-md space-y-8">
-            
-            {{-- Header & Duration Badge --}}
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-neutral-200">
-                <div>
-                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 border border-brand-200">
-                        {{-- Lucide Icon: Layers --}}
-                        <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path stroke-linecap="round" stroke-linejoin="round" d="m22 12.5-8.58 3.91a2 2 0 0 1-1.66 0L3.17 12.5"/><path stroke-linecap="round" stroke-linejoin="round" d="m22 17.5-8.58 3.91a2 2 0 0 1-1.66 0L3.17 17.5"/></svg>
-                        Examination Structure
-                    </span>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-secondary-500 tracking-tight mt-2">
-                        IELTS Test Format
-                    </h2>
-                </div>
-                
-                {{-- Total Duration Badge --}}
-                <div class="inline-flex items-center gap-3 bg-gradient-to-r from-secondary-500 to-brand-700 text-white px-5 py-3 rounded-2xl shadow-theme-md self-start sm:self-auto">
-                    <div class="w-9 h-9 rounded-xl bg-white/15 text-accent-two-300 flex items-center justify-center">
-                        {{-- Lucide Icon: Timer --}}
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="12" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
-                    </div>
-                    <div>
-                        <p class="text-[10px] uppercase tracking-wider text-accent-two-200 font-semibold">Total Duration</p>
-                        <p class="text-base font-black tracking-tight text-white">2 Hours 45 Minutes</p>
-                    </div>
-                </div>
-            </div>
-
-            {{-- Format Overview Text Box --}}
-            <div class="bg-brand-25/80 p-5 sm:p-6 rounded-2xl border border-neutral-200 text-neutral-700 text-sm leading-relaxed space-y-3">
-                <p>
-                    The IELTS examination involves <strong>Listening, Reading, Writing, and Speaking</strong> and caters for them all within a mere 3 hours. Adding all the examinations together, the total examination duration can be summed up to <strong>2 hours and 45 minutes</strong>.
-                </p>
-                <p>
-                    There are two variations of the IELTS test: <strong>Academic</strong> and <strong>General Training</strong>. The Listening and Speaking sections are identical in both variants, but the contents of the Reading and Writing parts are slightly different based on which test is taken.
-                </p>
-            </div>
-
-            {{-- 4 Test Modules Visual Grid --}}
+            {{-- SECTION 1: TYPES OF IELTS TEST --}}
             <div>
-                <p class="text-xs font-bold uppercase tracking-wider text-neutral-500 mb-4">
-                    Module Breakdown
-                </p>
+                <div class="mb-6">
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-secondary-500 tracking-tight mt-2">
+                        Types of <span
+                            class="bg-gradient-to-r from-brand-600 to-accent-two-600 bg-clip-text text-transparent">IELTS
+                            Test</span>
+                    </h2>
+                    <p class="text-sm text-neutral-600 mt-1">
+                        Select the test path aligned with your international goals.
+                    </p>
+                </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    
-                    {{-- Listening Module (Accent One) --}}
-                    <div class="rounded-2xl border border-neutral-200 bg-accent-one-25/60 p-5 flex flex-col justify-between hover:border-accent-one-300 hover:bg-white transition-all">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                    {{-- Academic Test Card --}}
+                    <div
+                        class="group relative rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-brand-25/30 hover:shadow-theme-xl flex flex-col justify-between">
                         <div>
-                            <div class="flex items-center justify-between mb-3">
-                                {{-- Lucide Icon: Headphones --}}
-                                <div class="w-9 h-9 rounded-xl bg-accent-one-100 text-accent-one-700 flex items-center justify-center">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>
+                            <div class="flex items-center justify-between mb-5">
+                                {{-- Lucide Icon: GraduationCap --}}
+                                <div
+                                    class="w-12 h-12 rounded-2xl bg-brand-100 flex items-center justify-center text-brand-700 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+                                        viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M6 12v5c3 3 9 3 12 0v-5" />
+                                    </svg>
                                 </div>
-                                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-accent-one-100 text-accent-one-800">Same for Both</span>
+                                <span
+                                    class="text-[11px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded-md border border-brand-200">
+                                    Academic Option
+                                </span>
                             </div>
-                            <h4 class="font-bold text-secondary-500 text-base">Listening</h4>
+                            <h3 class="text-xl font-bold text-secondary-500 group-hover:text-brand-600 transition-colors">
+                                Academic Test
+                            </h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed mt-2">
+                                This option is designed for students aspiring to pursue education in international academic
+                                institutions.
+                            </p>
                         </div>
-                        <p class="text-xs text-neutral-600 mt-3">Identical section in both Academic &amp; General Training</p>
+                        <div
+                            class="mt-6 pt-4 border-t border-neutral-200 flex items-center justify-between text-xs font-medium text-neutral-600">
+                            <span>Academic Reading &amp; Writing</span>
+                            <span class="text-brand-600 font-bold group-hover:underline inline-flex items-center gap-1">
+                                Higher Education
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                        </div>
                     </div>
 
-                    {{-- Reading Module (Accent Two) --}}
-                    <div class="rounded-2xl border border-neutral-200 bg-accent-two-25/60 p-5 flex flex-col justify-between hover:border-accent-two-300 hover:bg-white transition-all">
+                    {{-- General Training Test Card --}}
+                    <div
+                        class="group relative rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-theme-xs transition-all duration-300 hover:-translate-y-1 hover:border-accent-two-300 hover:bg-accent-two-25/30 hover:shadow-theme-xl flex flex-col justify-between">
                         <div>
-                            <div class="flex items-center justify-between mb-3">
-                                {{-- Lucide Icon: BookOpen --}}
-                                <div class="w-9 h-9 rounded-xl bg-accent-two-100 text-accent-two-700 flex items-center justify-center">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path stroke-linecap="round" stroke-linejoin="round" d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            <div class="flex items-center justify-between mb-5">
+                                {{-- Lucide Icon: Briefcase --}}
+                                <div
+                                    class="w-12 h-12 rounded-2xl bg-accent-two-100 flex items-center justify-center text-accent-two-700 group-hover:bg-accent-two-600 group-hover:text-white transition-colors duration-300">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+                                        viewBox="0 0 24 24" aria-hidden="true">
+                                        <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                                    </svg>
                                 </div>
-                                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-accent-two-100 text-accent-two-800">Slightly Different</span>
+                                <span
+                                    class="text-[11px] font-bold uppercase tracking-wider text-accent-two-800 bg-accent-two-50 px-2.5 py-1 rounded-md border border-accent-two-200">
+                                    General Option
+                                </span>
                             </div>
-                            <h4 class="font-bold text-secondary-500 text-base">Reading</h4>
+                            <h3
+                                class="text-xl font-bold text-secondary-500 group-hover:text-accent-two-700 transition-colors">
+                                General Training Test
+                            </h3>
+                            <p class="text-sm text-neutral-600 leading-relaxed mt-2">
+                                On the other hand, this test is the preferred choice for individuals seeking employment or
+                                opportunities to work in international settings.
+                            </p>
                         </div>
-                        <p class="text-xs text-neutral-600 mt-3">Contents differ based on Academic or General selection</p>
-                    </div>
-
-                    {{-- Writing Module (Brand) --}}
-                    <div class="rounded-2xl border border-neutral-200 bg-brand-25/60 p-5 flex flex-col justify-between hover:border-brand-300 hover:bg-white transition-all">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                {{-- Lucide Icon: PenTool --}}
-                                <div class="w-9 h-9 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m12 19 7-7 3 3-7 7-3-3z"/><path stroke-linecap="round" stroke-linejoin="round" d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
-                                </div>
-                                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-brand-100 text-brand-800">Slightly Different</span>
-                            </div>
-                            <h4 class="font-bold text-secondary-500 text-base">Writing</h4>
+                        <div
+                            class="mt-6 pt-4 border-t border-neutral-200 flex items-center justify-between text-xs font-medium text-neutral-600">
+                            <span>General Reading &amp; Writing</span>
+                            <span
+                                class="text-accent-two-700 font-bold group-hover:underline inline-flex items-center gap-1">
+                                Work &amp; Migration
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
                         </div>
-                        <p class="text-xs text-neutral-600 mt-3">Task topics vary based on Academic or General selection</p>
-                    </div>
-
-                    {{-- Speaking Module (Red) --}}
-                    <div class="rounded-2xl border border-neutral-200 bg-red-25/60 p-5 flex flex-col justify-between hover:border-red-300 hover:bg-white transition-all">
-                        <div>
-                            <div class="flex items-center justify-between mb-3">
-                                {{-- Lucide Icon: Mic --}}
-                                <div class="w-9 h-9 rounded-xl bg-red-100 text-red-700 flex items-center justify-center">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
-                                </div>
-                                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-100 text-red-800">Same for Both</span>
-                            </div>
-                            <h4 class="font-bold text-secondary-500 text-base">Speaking</h4>
-                        </div>
-                        <p class="text-xs text-neutral-600 mt-3">Identical format across Academic &amp; General Training</p>
                     </div>
 
                 </div>
             </div>
 
-            {{-- Exam Scheduling Rules --}}
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-neutral-200">
-                
-                {{-- Rule 1: No Break Rule --}}
-                <div class="flex items-start gap-3.5 bg-brand-25/50 p-4 rounded-2xl border border-neutral-200">
-                    <div class="flex-shrink-0 w-9 h-9 rounded-xl bg-brand-100 flex items-center justify-center text-brand-700">
-                        {{-- Lucide Icon: Clock --}}
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+
+            {{-- SECTION 2: IELTS TEST FORMAT --}}
+            <div
+                class="rounded-3xl border-0 sm:border border-neutral-200 bg-white p-0 sm:p-6 lg:p-8 sm:shadow-theme-md space-y-8">
+
+                {{-- Header & Duration Badge --}}
+                <div
+                    class="flex flex-col items-center justify-center gap-4 border-b border-neutral-200 pb-6 sm:flex-row sm:items-center sm:justify-between">
+
+                    {{-- Heading --}}
+                    <div class="flex flex-col items-center text-center sm:items-start sm:text-left">
+                        <span
+                            class="inline-flex items-center gap-1.5 rounded-full border border-brand-200 bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700">
+                            <svg class="h-3.5 w-3.5 text-brand-600" fill="none" stroke="currentColor"
+                                stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="m22 12.5-8.58 3.91a2 2 0 0 1-1.66 0L3.17 12.5" />
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="m22 17.5-8.58 3.91a2 2 0 0 1-1.66 0L3.17 17.5" />
+                            </svg>
+                            Examination Structure
+                        </span>
+
+                        <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-secondary-500 sm:text-3xl">
+                            IELTS Test Format
+                        </h2>
                     </div>
-                    <div>
-                        <h5 class="text-xs font-bold text-secondary-500 uppercase tracking-wide">Continuous Session</h5>
-                        <p class="text-xs text-neutral-600 leading-relaxed mt-1">
-                            In both IELTS tests, the Listening, Reading, and Writing sub-tests are done one after the other <strong>without any break in between</strong>.
-                        </p>
+
+                    {{-- Total Duration Badge --}}
+                    <div
+                        class="inline-flex items-center gap-3 self-center rounded-2xl bg-gradient-to-r from-secondary-500 to-brand-700 px-5 py-3 text-white shadow-theme-md sm:self-auto">
+                        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-white/15 text-accent-two-300">
+                            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24" aria-hidden="true">
+                                <line x1="10" x2="14" y1="2" y2="2" />
+                                <line x1="12" x2="12" y1="14" y2="11" />
+                                <circle cx="12" cy="14" r="8" />
+                            </svg>
+                        </div>
+
+                        <div>
+                            <p class="text-[10px] font-semibold uppercase tracking-wider text-accent-two-200">
+                                Total Duration
+                            </p>
+                            <p class="text-base font-black tracking-tight text-white">
+                                2 Hours 45 Minutes
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                {{-- Format Overview Text Box --}}
+                <div
+                    class="bg-brand-25/80 p-5 sm:p-6 rounded-2xl border border-neutral-200 text-neutral-700 text-sm leading-relaxed space-y-3">
+                    <p>
+                        The IELTS examination involves <strong>Listening, Reading, Writing, and Speaking</strong> and caters
+                        for them all within a mere 3 hours. Adding all the examinations together, the total examination
+                        duration can be summed up to <strong>2 hours and 45 minutes</strong>.
+                    </p>
+                    <p>
+                        There are two variations of the IELTS test: <strong>Academic</strong> and <strong>General
+                            Training</strong>. The Listening and Speaking sections are identical in both variants, but the
+                        contents of the Reading and Writing parts are slightly different based on which test is taken.
+                    </p>
+                </div>
+
+                {{-- 4 Test Modules Visual Grid --}}
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-neutral-500 mb-4">
+                        Module Breakdown
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                        {{-- Listening Module (Accent One) --}}
+                        <div
+                            class="rounded-2xl border border-neutral-200 bg-accent-one-25/60 p-5 flex flex-col justify-between hover:border-accent-one-300 hover:bg-white transition-all">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    {{-- Lucide Icon: Headphones --}}
+                                    <div
+                                        class="w-9 h-9 rounded-xl bg-accent-one-100 text-accent-one-700 flex items-center justify-center">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                                            viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+                                        </svg>
+                                    </div>
+                                    <span
+                                        class="px-2 py-0.5 rounded text-[10px] font-bold bg-accent-one-100 text-accent-one-800">Same
+                                        for Both</span>
+                                </div>
+                                <h4 class="font-bold text-secondary-500 text-base">Listening</h4>
+                            </div>
+                            <p class="text-xs text-neutral-600 mt-3">Identical section in both Academic &amp; General
+                                Training</p>
+                        </div>
+
+                        {{-- Reading Module (Accent Two) --}}
+                        <div
+                            class="rounded-2xl border border-neutral-200 bg-accent-two-25/60 p-5 flex flex-col justify-between hover:border-accent-two-300 hover:bg-white transition-all">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    {{-- Lucide Icon: BookOpen --}}
+                                    <div
+                                        class="w-9 h-9 rounded-xl bg-accent-two-100 text-accent-two-700 flex items-center justify-center">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                                            viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                                        </svg>
+                                    </div>
+                                    <span
+                                        class="px-2 py-0.5 rounded text-[10px] font-bold bg-accent-two-100 text-accent-two-800">Slightly
+                                        Different</span>
+                                </div>
+                                <h4 class="font-bold text-secondary-500 text-base">Reading</h4>
+                            </div>
+                            <p class="text-xs text-neutral-600 mt-3">Contents differ based on Academic or General selection
+                            </p>
+                        </div>
+
+                        {{-- Writing Module (Brand) --}}
+                        <div
+                            class="rounded-2xl border border-neutral-200 bg-brand-25/60 p-5 flex flex-col justify-between hover:border-brand-300 hover:bg-white transition-all">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    {{-- Lucide Icon: PenTool --}}
+                                    <div
+                                        class="w-9 h-9 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                                            viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="m12 19 7-7 3 3-7 7-3-3z" />
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18z" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M2 2l7.586 7.586" />
+                                            <circle cx="11" cy="11" r="2" />
+                                        </svg>
+                                    </div>
+                                    <span
+                                        class="px-2 py-0.5 rounded text-[10px] font-bold bg-brand-100 text-brand-800">Slightly
+                                        Different</span>
+                                </div>
+                                <h4 class="font-bold text-secondary-500 text-base">Writing</h4>
+                            </div>
+                            <p class="text-xs text-neutral-600 mt-3">Task topics vary based on Academic or General
+                                selection</p>
+                        </div>
+
+                        {{-- Speaking Module (Red) --}}
+                        <div
+                            class="rounded-2xl border border-neutral-200 bg-red-25/60 p-5 flex flex-col justify-between hover:border-red-300 hover:bg-white transition-all">
+                            <div>
+                                <div class="flex items-center justify-between mb-3">
+                                    {{-- Lucide Icon: Mic --}}
+                                    <div
+                                        class="w-9 h-9 rounded-xl bg-red-100 text-red-700 flex items-center justify-center">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                                            viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                            <line x1="12" x2="12" y1="19" y2="22" />
+                                        </svg>
+                                    </div>
+                                    <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-red-100 text-red-800">Same
+                                        for Both</span>
+                                </div>
+                                <h4 class="font-bold text-secondary-500 text-base">Speaking</h4>
+                            </div>
+                            <p class="text-xs text-neutral-600 mt-3">Identical format across Academic &amp; General
+                                Training</p>
+                        </div>
+
                     </div>
                 </div>
 
-                {{-- Rule 2: Flexible Speaking Arrangement --}}
-                <div class="flex items-start gap-3.5 bg-accent-two-25/50 p-4 rounded-2xl border border-neutral-200">
-                    <div class="flex-shrink-0 w-9 h-9 rounded-xl bg-accent-two-100 flex items-center justify-center text-accent-two-700">
-                        {{-- Lucide Icon: CalendarDays --}}
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg>
+                {{-- Exam Scheduling Rules --}}
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-neutral-200">
+
+                    {{-- Rule 1: No Break Rule --}}
+                    <div class="flex items-start gap-3.5 bg-brand-25/50 p-4 rounded-2xl border border-neutral-200">
+                        <div
+                            class="flex-shrink-0 w-9 h-9 rounded-xl bg-brand-100 flex items-center justify-center text-brand-700">
+                            {{-- Lucide Icon: Clock --}}
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h5 class="text-xs font-bold text-secondary-500 uppercase tracking-wide">Continuous Session
+                            </h5>
+                            <p class="text-xs text-neutral-600 leading-relaxed mt-1">
+                                In both IELTS tests, the Listening, Reading, and Writing sub-tests are done one after the
+                                other <strong>without any break in between</strong>.
+                            </p>
+                        </div>
                     </div>
-                    <div>
-                        <h5 class="text-xs font-bold text-secondary-500 uppercase tracking-wide">Flexible Speaking Schedule</h5>
-                        <p class="text-xs text-neutral-600 leading-relaxed mt-1">
-                            Speaking might be arranged to be completed <strong>up to one week before or after</strong> an individual’s remaining test parts depending on test center availability.
-                        </p>
+
+                    {{-- Rule 2: Flexible Speaking Arrangement --}}
+                    <div class="flex items-start gap-3.5 bg-accent-two-25/50 p-4 rounded-2xl border border-neutral-200">
+                        <div
+                            class="flex-shrink-0 w-9 h-9 rounded-xl bg-accent-two-100 flex items-center justify-center text-accent-two-700">
+                            {{-- Lucide Icon: CalendarDays --}}
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24" aria-hidden="true">
+                                <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                                <line x1="16" x2="16" y1="2" y2="6" />
+                                <line x1="8" x2="8" y1="2" y2="6" />
+                                <line x1="3" x2="21" y1="10" y2="10" />
+                                <path d="M8 14h.01" />
+                                <path d="M12 14h.01" />
+                                <path d="M16 14h.01" />
+                                <path d="M8 18h.01" />
+                                <path d="M12 18h.01" />
+                                <path d="M16 18h.01" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h5 class="text-xs font-bold text-secondary-500 uppercase tracking-wide">Flexible Speaking
+                                Schedule</h5>
+                            <p class="text-xs text-neutral-600 leading-relaxed mt-1">
+                                Speaking might be arranged to be completed <strong>up to one week before or after</strong>
+                                an individual’s remaining test parts depending on test center availability.
+                            </p>
+                        </div>
                     </div>
+
                 </div>
 
             </div>
 
         </div>
-
-    </div>
-</section>
+    </section>
 @endsection

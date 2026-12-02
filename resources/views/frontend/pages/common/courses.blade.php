@@ -98,7 +98,7 @@
 
                     {{-- Read More --}}
                     <a
-                        href="{{ url('/courses/' . $course['slug']) }}"
+                        href="{{ route('course-details', $course['slug']) }}"
                         class="inline-flex items-center justify-center gap-1.5 rounded-xl border px-4 py-2 text-xs font-bold uppercase tracking-wider transition-all duration-300 hover:shadow-theme-sm focus:outline-none focus:ring-4 {{ $theme['button'] }}">
 
                         <span>Read More</span>

@@ -25,7 +25,7 @@
                             </span>
                         </div>
 
-                        <h3 class="font-display text-3xl font-extrabold uppercase leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl" data-aos="fade-up" data-aos-duration="800">
+                        <h3 class="font-display text-2xl font-extrabold uppercase leading-tight tracking-tight text-white sm:text-3xl lg:text-5xl" data-aos="fade-up" data-aos-duration="800">
                             Have Questions About Enrolment?
                         </h3>
 

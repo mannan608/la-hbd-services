@@ -117,10 +117,10 @@
 
                                 </template>
 
-                                <div class="flex flex-1 flex-col p-7">
+                                <div class="flex flex-1 flex-col p-4 sm:p-6 md:p-7">
 
                                     {{--  COURSE HEADER --}}
-                                    <div class="mb-4 flex items-start justify-between"
+                                    <div class="mb-2 sm:mb-3 flex items-start justify-between"
                                         :class="course.featured ? 'pr-24' : ''">
 
                                         <div>
@@ -175,7 +175,7 @@
 
 
                                     {{--  PRICE --}}
-                                    <div class="mb-5">
+                                    <div class="mb-3 sm:mb-4">
 
                                         <span class="text-4xl font-extrabold tracking-tight"
                                             :class="course.featured ? 'text-brand-700' : 'text-secondary-500'"

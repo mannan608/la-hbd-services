@@ -101,7 +101,7 @@
                 </div>
             </div>
             <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4  text-xs text-neutral-200">
-                <p class="text-sm">Copyright © 2026 HBD Language Academy. All Rights Reserved.</p>
+                <p class="text-sm">Copyright © 2026 HBD Services. All Rights Reserved.</p>
                 <div class="flex items-center gap-4 uppercase">
                     <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
                     <a class="hover:text-white transition-colors" href="#">Terms &amp; Conditions</a>

@@ -2,17 +2,20 @@
      onsubmit="event.preventDefault(); alert('Course prospectus PDF has been dispatched to your email address.');">
 
      {{-- Form heading --}}
-     <div class="border-b border-neutral-200 pb-4">
 
-         <span class="font-display text-lg font-bold uppercase tracking-tight text-secondary-500">
+     <div
+         class="flex flex-col items-center justify-center gap-2 border-b border-neutral-200 pb-4 sm:items-start sm:justify-start sm:gap-2">
+
+         <span class="text-center text-lg font-bold uppercase tracking-tight text-secondary-500 sm:text-left">
              Register with Us to Take the Next Step
          </span>
 
-         <p class="mt-1 text-[10px] font-bold uppercase tracking-wider text-brand-600">
+         <p class="text-center text-[10px] font-bold uppercase tracking-wider text-brand-600 sm:pt-1 sm:text-left">
              Direct dispatch to your primary inbox
          </p>
 
      </div>
+
 
 
      {{-- Name --}}

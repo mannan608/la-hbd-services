@@ -68,6 +68,13 @@ class FrontendController extends Controller
      public function ptePrograms(){
         return view('frontend.pages.courses.pte');
     }
+    
+     public function spokenEnglishPrograms(){
+        return view('frontend.pages.courses.spoken-english');
+    }
+     public function writingGrammarPrograms(){
+        return view('frontend.pages.courses.writing-grammar');
+    }
  
     
 }

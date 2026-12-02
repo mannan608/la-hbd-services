@@ -6,7 +6,7 @@
         "premium": true,
         "online": true,
         "name": "IELTS Preparation",
-        "slug": "ielts-preparation",
+        "slug": "ielts",
         "image": "images/courses/ielts-preparation.webp",
         "description": "Prepare confidently for IELTS with focused training in Listening, Reading, Writing, and Speaking, supported by practical strategies, expert guidance, and realistic mock tests."
     },
@@ -17,7 +17,7 @@
         "premium": true,
         "online": true,
         "name": "PTE Preparation",
-        "slug": "pte-preparation",
+        "slug": "pte",
         "image": "images/courses/pte-preparation.webp",
         "description": "Build the skills and strategies you need to achieve your target PTE score with expert guidance, practical exercises, and realistic mock tests covering all key question types."
     },

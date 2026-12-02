@@ -18,21 +18,21 @@
                                 <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-one-400 opacity-75"></span>
                                 <span class="relative inline-flex h-2 w-2 rounded-full bg-accent-one-400"></span>
                             </span>
-                            <span>British Council & Pearson Certified Academy</span>
+                            <span>British Council Certified Academy</span>
                         </div>
 
                         {{-- Main Headline --}}
                         <div class="flex flex-col gap-3" data-aos="fade-up" data-aos-duration="800">
-                            <h1 class="font-display text-4xl font-extrabold uppercase leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
+                            <h1 class="font-display text-3xl font-extrabold uppercase leading-[1.08] tracking-tight text-white sm:text-4xl lg:text-6xl">
                                 THE SMART WAY TO
                             </h1>
                             <div class="flex flex-wrap items-center gap-3">
                                 <div class="inline-block self-start -rotate-1 rounded-xl bg-gradient-to-r from-red-600 via-red-500 to-red-600 px-4 py-1.5 shadow-lg shadow-red-600/30 ring-1 ring-white/20 sm:px-5">
-                                    <span class="font-display text-3xl font-extrabold uppercase leading-[1.08] tracking-tight text-white sm:text-4xl lg:text-5xl">
+                                    <span class="font-display text-2xl font-extrabold uppercase leading-[1.08] tracking-tight text-white sm:text-3xl lg:text-5xl">
                                         IELTS & PTE
                                     </span>
                                 </div>
-                                <span class="font-display text-4xl font-extrabold uppercase leading-[1.08] tracking-tight bg-gradient-to-r from-accent-two-300 via-white to-accent-one-300 bg-clip-text text-transparent sm:text-5xl lg:text-6xl">
+                                <span class="font-display text-3xl font-extrabold uppercase leading-[1.08] tracking-tight bg-gradient-to-r from-accent-two-300 via-white to-accent-one-300 bg-clip-text text-transparent sm:text-4xl lg:text-6xl">
                                     SUCCESS
                                 </span>
                             </div>
@@ -72,16 +72,16 @@
                         {{-- Social Proof & Trust Metrics --}}
                         <div class="mt-4 grid grid-cols-3 gap-4 border-t border-white/15 pt-6 sm:gap-6" data-aos="fade-up" data-aos-duration="1100">
                             <div class="flex flex-col">
-                                <span class="font-display text-2xl font-extrabold text-accent-two-300 sm:text-3xl">10,000+</span>
-                                <span class="text-xs font-medium uppercase tracking-wider text-neutral-300">Enrolled Students</span>
+                                <span class="font-display text-xl font-extrabold text-accent-two-300 sm:text-3xl">10,000+</span>
+                                <span class="text-[9px] sm:text-xs font-medium uppercase tracking-wider text-neutral-300">Enrolled Students</span>
                             </div>
                             <div class="flex flex-col border-l border-white/15 pl-4 sm:pl-6">
-                                <span class="font-display text-2xl font-extrabold text-accent-one-300 sm:text-3xl">98.4%</span>
-                                <span class="text-xs font-medium uppercase tracking-wider text-neutral-300">Pass Rate</span>
+                                <span class="font-display text-xl font-extrabold text-accent-one-300 sm:text-3xl">98.4%</span>
+                                <span class="text-[9px] sm:text-xs font-medium uppercase tracking-wider text-neutral-300">Pass Rate</span>
                             </div>
                             <div class="flex flex-col border-l border-white/15 pl-4 sm:pl-6">
-                                <span class="font-display text-2xl font-extrabold text-red-300 sm:text-3xl">8.5 / 9.0</span>
-                                <span class="text-xs font-medium uppercase tracking-wider text-neutral-300">Top Band Score</span>
+                                <span class="font-display text-xl font-extrabold text-red-300 sm:text-3xl">8.5 / 9.0</span>
+                                <span class="text-[9px] sm:text-xs font-medium uppercase tracking-wider text-neutral-300">Top Band Score</span>
                             </div>
                         </div>
 

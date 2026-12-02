@@ -37,7 +37,7 @@
          {{-- Lead Capture Card Container --}}
          <div class="grid grid-cols-1 overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-theme-lg lg:grid-cols-12" data-aos="fade-up" data-aos-duration="900">
              {{-- LEFT CONTENT --}}
-             <div class="flex flex-col justify-between gap-8 bg-gradient-to-br from-brand-50 via-accent-two-50/75 to-accent-one-50/60 p-6 sm:p-8 md:p-12 lg:col-span-7 border-b lg:border-b-0 lg:border-r border-neutral-200" data-aos="fade-right" data-aos-duration="900" data-aos-delay="200">
+             <div class="flex flex-col justify-between gap-8 bg-gradient-to-br from-brand-50 via-accent-two-50/75 to-accent-one-50/60 p-4 sm:p-6 md:p-8 lg:p-10 lg:col-span-7 border-b lg:border-b-0 lg:border-r border-neutral-200" data-aos="fade-right" data-aos-duration="900" data-aos-delay="200">
 
                  <div class="flex flex-col gap-6">
 
@@ -45,8 +45,6 @@
                      <div class="inline-flex items-center gap-2 self-start rounded-full border border-neutral-200 bg-white/95 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider shadow-2xs backdrop-blur-md">
                          <span class="flex h-2 w-2 rounded-full bg-red-500"></span>
                          <span class="text-secondary-500">Dream IELTS & PTE Score</span>
-                         <span class="text-neutral-300">/</span>
-                         <span class="text-neutral-600">2026 Calendar</span>
                      </div>
 
                      {{-- Card Heading --}}

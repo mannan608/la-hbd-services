@@ -4,7 +4,7 @@
 
         <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             {{-- Standardized Section Heading --}}
-            <div class="mx-auto max-w-3xl text-center mb-12 md:mb-16">
+            <div class="mx-auto max-w-3xl text-center mb-6 md:mb-10">
                 <span class="inline-flex items-center gap-2 rounded-full border border-accent-two-200 bg-accent-two-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-accent-two-800 shadow-xs" data-aos="fade-up" data-aos-duration="600">
                     <span class="relative flex h-2 w-2">
                         <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-two-500 opacity-60"></span>
@@ -74,7 +74,7 @@
 
             {{-- Trust Bar --}}
             <div 
-                class="mt-12 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 border-t border-neutral-200 pt-8 text-sm font-medium text-neutral-700"
+                class="mt-8 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 border-t border-neutral-200 pt-6 text-sm font-medium text-neutral-700"
                 data-aos="fade-up"
                 data-aos-duration="900"
                 data-aos-delay="300"

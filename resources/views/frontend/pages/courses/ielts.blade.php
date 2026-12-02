@@ -323,7 +323,7 @@
         </div>
     </section>
 
-    <section class="bg-gradient-to-b from-accent-two-25/50 to-brand-25/60 py-10 pb-16">
+    <section class="bg-white py-10 pb-16">
     <div class="max-w-7xl mx-auto space-y-12 px-4 md:px-6 lg:px-8">
 
         {{-- SECTION 1: TYPES OF IELTS TEST --}}
@@ -400,33 +400,55 @@
 
 
         {{-- SECTION 2: IELTS TEST FORMAT --}}
-        <div class="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 lg:p-10 shadow-theme-md space-y-8">
+        <div class="rounded-3xl border-0 sm:border border-neutral-200 bg-white p-0 sm:p-6 lg:p-8 sm:shadow-theme-md space-y-8">
             
             {{-- Header & Duration Badge --}}
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-neutral-200">
-                <div>
-                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 border border-brand-200">
-                        {{-- Lucide Icon: Layers --}}
-                        <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path stroke-linecap="round" stroke-linejoin="round" d="m22 12.5-8.58 3.91a2 2 0 0 1-1.66 0L3.17 12.5"/><path stroke-linecap="round" stroke-linejoin="round" d="m22 17.5-8.58 3.91a2 2 0 0 1-1.66 0L3.17 17.5"/></svg>
-                        Examination Structure
-                    </span>
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-secondary-500 tracking-tight mt-2">
-                        IELTS Test Format
-                    </h2>
-                </div>
-                
-                {{-- Total Duration Badge --}}
-                <div class="inline-flex items-center gap-3 bg-gradient-to-r from-secondary-500 to-brand-700 text-white px-5 py-3 rounded-2xl shadow-theme-md self-start sm:self-auto">
-                    <div class="w-9 h-9 rounded-xl bg-white/15 text-accent-two-300 flex items-center justify-center">
-                        {{-- Lucide Icon: Timer --}}
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="12" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
-                    </div>
-                    <div>
-                        <p class="text-[10px] uppercase tracking-wider text-accent-two-200 font-semibold">Total Duration</p>
-                        <p class="text-base font-black tracking-tight text-white">2 Hours 45 Minutes</p>
-                    </div>
-                </div>
-            </div>
+          <div class="flex flex-col items-center justify-center gap-4 border-b border-neutral-200 pb-6 sm:flex-row sm:items-center sm:justify-between">
+
+    {{-- Heading --}}
+    <div class="flex flex-col items-center gap-2 text-center sm:items-start sm:text-left">
+
+        <span class="inline-flex items-center gap-1.5 rounded-full border border-brand-200 bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700">
+            <svg class="h-3.5 w-3.5 text-brand-600" fill="none" stroke="currentColor"
+                stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="m22 12.5-8.58 3.91a2 2 0 0 1-1.66 0L3.17 12.5" />
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="m22 17.5-8.58 3.91a2 2 0 0 1-1.66 0L3.17 17.5" />
+            </svg>
+            Examination Structure
+        </span>
+
+        <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-secondary-500 sm:text-3xl">
+            IELTS Test Format
+        </h2>
+    </div>
+
+    {{-- Total Duration Badge --}}
+    <div class="inline-flex items-center gap-3 self-center rounded-2xl bg-gradient-to-r from-secondary-500 to-brand-700 px-5 py-3 text-white shadow-theme-md sm:self-auto">
+
+        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-white/15 text-accent-two-300">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor"
+                stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="10" x2="14" y1="2" y2="2" />
+                <line x1="12" x2="12" y1="14" y2="11" />
+                <circle cx="12" cy="14" r="8" />
+            </svg>
+        </div>
+
+        <div>
+            <p class="text-[10px] font-semibold uppercase tracking-wider text-accent-two-200">
+                Total Duration
+            </p>
+            <p class="text-base font-black tracking-tight text-white">
+                2 Hours 45 Minutes
+            </p>
+        </div>
+    </div>
+
+</div>
 
             {{-- Format Overview Text Box --}}
             <div class="bg-brand-25/80 p-5 sm:p-6 rounded-2xl border border-neutral-200 text-neutral-700 text-sm leading-relaxed space-y-3">

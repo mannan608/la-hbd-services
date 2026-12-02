@@ -4,6 +4,7 @@ use App\Http\Controllers\Admin\AuthController;
 use App\Http\Controllers\Frontend\BlogController;
 use App\Http\Controllers\Student\StudentController;
 use App\Http\Controllers\Frontend\ContactController;
+use App\Http\Controllers\Frontend\CourseController;
 use App\Http\Controllers\Frontend\FrontendController;
 use App\Http\Controllers\Student\ProfileController;
 use App\SEO\Controllers\SitemapController;
@@ -34,9 +35,14 @@ Route::get('/blogs', [BlogController::class, 'index'])
 Route::get('/blogs/{slug}', [BlogController::class, 'show'])
     ->name('blog-details');
 
-Route::get('/online-programs', [FrontendController::class, 'onlinePrograms'])->name('online-programs');
-Route::get('/ielts', [FrontendController::class, 'ieltsPrograms'])->name('ielts');
-Route::get('/pte', [FrontendController::class, 'ptePrograms'])->name('pte');
+Route::get('courses/online-programs', [FrontendController::class, 'onlinePrograms'])->name('online-programs');
+Route::get('courses/ielts', [FrontendController::class, 'ieltsPrograms'])->name('ielts');
+Route::get('courses/pte', [FrontendController::class, 'ptePrograms'])->name('pte');
+Route::get('courses/spoken-english', [FrontendController::class, 'spokenEnglishPrograms'])->name('spoken-english');
+Route::get('courses/writing-grammar', [FrontendController::class, 'writingGrammarPrograms'])->name('writing-grammar');
+Route::get('courses', [CourseController::class, 'index'])->name('courses');
+Route::get('courses/{slug}', [CourseController::class, 'show'])->name('course-details');
+
 Route::get('/ceo', [FrontendController::class, 'owner'])->name('owner');
 
 

@@ -13,7 +13,7 @@
             </div>
             {{-- Heading --}}
             <h2
-                class="max-w-xl font-sans text-3xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[42px]">
+                class="max-w-xl font-sans text-2xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[42px]">
                 A Message From <span class="bg-gradient-to-r from-accent-two-300 via-white to-accent-one-300 bg-clip-text text-transparent">Our CEO</span>
             </h2>
             {{-- Heading decoration --}}

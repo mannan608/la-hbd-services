@@ -28,7 +28,7 @@
     @include('frontend.pages.about.section')
 
     <!-- OUR MISSION ,Vision AND VALUES -->
-    <section class="relative overflow-hidden bg-gradient-to-b from-brand-25 via-white to-accent-two-25/60 py-16 sm:py-20 lg:py-24">
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-25 via-white to-accent-two-25/60 pt-0 md:pt-12">
         <div class="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full bg-brand-200/25 blur-3xl"></div>
         <div class="pointer-events-none absolute -right-24 bottom-16 h-72 w-72 rounded-full bg-accent-one-200/25 blur-3xl"></div>
 
@@ -235,7 +235,7 @@
 
     </section>
 
-    <section class="bg-gradient-to-b from-accent-two-25/60 via-white to-brand-25/60 py-16 sm:py-20 lg:py-24">
+    <section class="bg-gradient-to-b from-accent-two-25/60 via-white to-brand-25/60 py-16 md:py-20 lg:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
             <header class="mx-auto max-w-2xl px-4 mb-12 text-center">

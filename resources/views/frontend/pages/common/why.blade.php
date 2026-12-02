@@ -46,8 +46,8 @@
             </span>
 
             <h2 class="mt-4 text-3xl font-extrabold tracking-tight text-secondary-500 sm:text-4xl lg:text-5xl" data-aos="fade-up" data-aos-duration="800">
-                Why Over <span class="relative inline-block bg-gradient-to-r from-brand-600 via-accent-two-600 to-accent-one-600 bg-clip-text text-transparent">
-                    10,000+ Students Trust Us
+                Why Our <span class="relative inline-block bg-gradient-to-r from-brand-600 via-accent-two-600 to-accent-one-600 bg-clip-text text-transparent">
+                    Students Trust Us
                     <svg class="absolute -bottom-2 left-0 w-full" height="8" viewBox="0 0 120 8" fill="none" preserveAspectRatio="none">
                         <path d="M2 6C30 2 60 2 118 5" stroke="url(#uGradWhy)" stroke-width="3" stroke-linecap="round" />
                         <defs>
