@@ -29,22 +29,22 @@
                     </h4>
                     <ul class="flex flex-col gap-2  text-sm">
                          <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways"> Coaching Classes (IELTS)</a>
+                                <a href="{{route('ielts')}}"> Coaching Classes (IELTS)</a>
                             </li>
                             <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways"> Mock Tests (IELTS)</a>
+                                <a href="{{route('ielts')}}"> Mock Tests (IELTS)</a>
                             </li>
                          <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways"> Coaching Classes (PTE)</a>
+                                <a href="{{route('pte')}}"> Coaching Classes (PTE)</a>
                             </li>
                             <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways"> Mock Tests (PTE)</a>
+                                <a href="{{route('pte')}}"> Mock Tests (PTE)</a>
                             </li>
                         <li class="text-neutral-200 hover:text-white transition-colors">
-                            <a href="#courses">Speaking English</a>
+                            <a href="{{route('spoken-english')}}">Speaking English</a>
                         </li>
                         <li class="text-neutral-200 hover:text-white transition-colors">
-                            <a href="#courses">Writing & Grammar</a>
+                            <a href="{{route('writing-grammar')}}">Writing & Grammar</a>
                         </li>
                     </ul>
                 </div>
@@ -55,22 +55,22 @@
                    <ul class="flex flex-col gap-2  text-sm">
 
                             <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways">About Us</a>
+                                <a href="{{route('about')}}">About Us</a>
                             </li>
                             <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways">Exam Registration</a>
+                                <a href="{{route('contact')}}">Exam Registration</a>
                             </li>
                             <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways"> Blogs</a>
+                                <a href="#">Blogs</a>
                             </li>
                             <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways">Our Events</a>
+                                <a href="#">Our Events</a>
                             </li>
                             <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways"> FAQ</a>
+                                <a href="#"> FAQ</a>
                             </li>
                              <li class="text-neutral-200 hover:text-white transition-colors">
-                                <a href="#pathways">Contact</a>
+                                <a href="{{route('contact')}}">Contact Us</a>
                             </li>
                         </ul>
                 </div>
@@ -85,7 +85,7 @@
                         <p><strong class="text-white">Email:</strong> info@hbdlanguageacademy.com</p>
                     </div>
                     <div class="flex space-x-3">
-                        <a href="#"
+                        <a href="https://www.facebook.com/hbdlanguageacademy"
                             class="w-8 h-8 bg-white rounded-lg flex items-center justify-center text-slate-400 hover:bg-white hover:text-brand-600 transition"><i
                                 class="fa-brands fa-facebook-f text-sm"></i></a>
                         <a href="#"

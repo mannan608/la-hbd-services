@@ -21,8 +21,8 @@ Route::get('/generate-sitemap', [SitemapController::class, 'generate']);
 
 //static pages
 Route::get('/', [FrontendController::class, 'homePage'])->name('home');
-Route::get('/about', [FrontendController::class, 'aboutPage'])->name('about');
-Route::get('/contact', [FrontendController::class, 'contactPage'])->name('contact');
+Route::get('/about-us', [FrontendController::class, 'aboutPage'])->name('about');
+Route::get('/contact-us', [FrontendController::class, 'contactPage'])->name('contact');
 Route::get('/faqs', [FrontendController::class, 'faqs'])->name('faqs');
 Route::get('/privacy-policy', [FrontendController::class, 'privacyPolicy'])->name('privacy-policy');
 Route::get('/terms-conditions', [FrontendController::class, 'termsConditions'])->name('terms-conditions');

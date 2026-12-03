@@ -25,7 +25,7 @@
              Full Legal Name *
          </label>
 
-         <input id="full-name" type="text" required placeholder="e.g. Alex Henderson"
+         <input id="full-name" type="text" required placeholder="e.g. John Doe"
              class="h-11 w-full rounded-lg border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 placeholder:text-neutral-400 transition-all duration-200 focus:border-brand-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-brand-500/15" />
 
      </div>

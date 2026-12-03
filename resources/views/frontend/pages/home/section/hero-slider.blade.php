@@ -48,7 +48,7 @@
                         <div class="flex flex-col gap-4 pt-2 sm:flex-row sm:items-center" data-aos="fade-up" data-aos-duration="1000">
                             {{-- Primary CTA --}}
                             <a 
-                                href="#courses"
+                                href="#prospectus"
                                 class="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-white shadow-lg shadow-brand-500/30 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:from-brand-400 hover:to-brand-500 hover:shadow-brand-500/45 focus:outline-none focus:ring-4 focus:ring-accent-two-400/40"
                             >
                                 <span>GET STARTED FOR FREE</span>
@@ -59,7 +59,7 @@
 
                             {{-- Secondary CTA --}}
                             <a 
-                                href="#prospectus"
+                                href="#courses"
                                 class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-accent-two-300/40 bg-white/10 px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-white backdrop-blur-xs transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-white hover:bg-white hover:text-secondary-500 hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-white/25"
                             >
                                 <span class="material-symbols-outlined text-lg leading-none text-accent-two-300">

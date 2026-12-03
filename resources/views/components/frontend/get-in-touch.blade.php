@@ -13,7 +13,7 @@
 
     <div class="flex justify-end mt-4 md:mt-6">
         <button type="submit"
-            class=" text-base   bg-brand-600 text-white px-4 py-2.5 lg:px-6 lg:py-3 rounded-lg font-normal hover:bg-brand-600 transition">
+            class=" text-base   bg-brand-600 text-white px-4 py-2.5 lg:px-6 lg:py-3 rounded-lg font-medium hover:bg-brand-600 transition">
             Submit Message
         </button>
     </div>

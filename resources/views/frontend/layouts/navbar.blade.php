@@ -25,7 +25,7 @@
 
                 </button>
                 <!-- Logo -->
-                <div class="p-1.5 flex items-center gap-2">
+                <div class="p-1.5 w-20 sm:w-28 flex items-center gap-2">
                     <a href="/" class="flex items-center gap-3 group font-semibold">
                         <img src="{{ asset('logo.webp') }}" alt="HBD Language Academy" class="w-auto">
                     </a>
@@ -150,7 +150,7 @@
 
                 <div class="flex items-center gap-4 lg:gap-6">
                     <button type="button" @click="bookingOpen = true"
-                        class="hidden md:flex text-sm uppercase bg-white text-brand-500 px-4 py-2 lg:px-6 lg:py-2.5 border border-brand-500 rounded-lg font-medium hover:bg-brand-600 hover:text-white transition">
+                        class="flex text-xs sm:text-sm uppercase bg-white text-brand-500 px-4 py-2 lg:px-6 lg:py-2.5 border border-brand-500 rounded-lg font-medium hover:bg-brand-600 hover:text-white transition">
                         Free Book Now
                     </button>
                 </div>
