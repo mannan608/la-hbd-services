@@ -49,25 +49,14 @@
          <select id="area-interest" required
              class="h-11 w-full rounded-lg border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 transition-all duration-200 focus:border-brand-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-brand-500/15">
 
-             <option value="">
-                 Select course...
-             </option>
+              <option value="" selected disabled>
+                Select your course interest
+            </option>
 
-             <option value="trade">
-                 IELTS Preparation
-             </option>
-
-             <option value="health">
-                 PTE Preparation
-             </option>
-
-             <option value="business">
-                 Speaking English
-             </option>
-
-             <option value="all">
-                 Writing & Grammar
-             </option>
+             <option value="ielts">IELTS Preparation</option>
+            <option value="pte">PTE Preparation</option>
+            <option value="speaking">Speaking English</option>
+            <option value="writing_grammar">Writing & Grammar</option>
 
          </select>
 

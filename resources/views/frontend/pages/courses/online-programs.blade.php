@@ -3,9 +3,11 @@
 @section('content')
     <section class="relative overflow-hidden bg-gradient-to-br from-secondary-500 via-brand-950 to-brand-900 py-12 lg:py-20">
         {{-- Multi-Brand Ambient Lighting --}}
-        <div class="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-accent-two-500/20 blur-3xl"></div>
+        <div class="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-accent-two-500/20 blur-3xl">
+        </div>
         <div class="pointer-events-none absolute -bottom-24 right-0 h-80 w-80 rounded-full bg-brand-500/30 blur-3xl"></div>
-        <div class="pointer-events-none absolute left-1/3 top-1/4 h-72 w-72 rounded-full bg-accent-one-500/10 blur-3xl"></div>
+        <div class="pointer-events-none absolute left-1/3 top-1/4 h-72 w-72 rounded-full bg-accent-one-500/10 blur-3xl">
+        </div>
 
         <div class="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
             {{-- Grid Container --}}
@@ -37,7 +39,7 @@
                     <div class="my-6 flex flex-col gap-4 pt-2 sm:flex-row sm:items-center" data-aos="fade-up"
                         data-aos-duration="1000">
                         {{-- Primary CTA --}}
-                        <a href="#courses"
+                        <a href="#prospectus"
                             class="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-red-600 to-red-500 px-7 py-3.5 text-xs font-bold uppercase tracking-wider text-white shadow-lg shadow-red-600/30 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:from-red-500 hover:to-red-600 hover:shadow-red-600/45 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-accent-two-400/40">
                             <span>Book Free Demo Class</span>
                             <span
@@ -52,7 +54,8 @@
                         <div class="flex items-start gap-3 w-fit">
                             <div
                                 class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-accent-one-500/20 text-accent-one-300 border border-accent-one-400/30">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
@@ -66,7 +69,8 @@
                         <div class="flex items-start gap-3 w-fit">
                             <div
                                 class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-accent-two-500/20 text-accent-two-300 border border-accent-two-400/30">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M5 13l4 4L19 7"></path>
                                 </svg>
@@ -81,75 +85,11 @@
 
                 {{-- RIGHT COLUMN: Lead Form Card --}}
                 <div class="lg:col-span-5">
-                    <div class="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-theme-xl">
-
-                        <!-- Form Header -->
-                        <div class="mb-6 border-b border-neutral-200 pb-4">
-                            <h3 class="text-xl font-extrabold text-secondary-500">Begin Your IELTS &amp; PTE Success Journey</h3>
-                            <p class="text-xs font-medium text-brand-600 mt-1">Fill out the form below and we will reach out
-                                within 24 hours.</p>
-                        </div>
-
-                        <!-- Lead Form -->
-                        <form action="#" method="POST" class="space-y-4">
-                            @csrf
-
-                            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                                <!-- Full Name -->
-                                <div>
-                                    <label for="name"
-                                        class="block text-xs font-bold text-neutral-800 uppercase tracking-wider mb-1.5">Full
-                                        Name *</label>
-                                    <input type="text" id="name" name="name" autocomplete="name" placeholder="John Doe" required
-                                        class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 placeholder-neutral-400 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
-                                </div>
-
-                                <!-- Email -->
-                                <div>
-                                    <label for="email"
-                                        class="block text-xs font-bold text-neutral-800 uppercase tracking-wider mb-1.5">Email
-                                        Address *</label>
-                                    <input type="email" id="email" name="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="john@example.com"
-                                        required
-                                        class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 placeholder-neutral-400 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
-                                </div>
-                            </div>
-
-
-
-                            <!-- Phone Number -->
-                            <div>
-                                <label for="phone"
-                                    class="block text-xs font-bold text-neutral-800 uppercase tracking-wider mb-1.5">Phone
-                                    Number *</label>
-                                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+880 1978-855506" required
-                                    class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 placeholder-neutral-400 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
-                            </div>
-
-                            <!-- Program Selection -->
-                            <div>
-                                <label for="program"
-                                    class="block text-xs font-bold text-neutral-800 uppercase tracking-wider mb-1.5">Select
-                                    Program</label>
-                                <select id="program" name="program"
-                                    class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
-                                    <option value="ielts">IELTS Academic / General</option>
-                                    <option value="pte">PTE Academic</option>
-                                    <option value="both">Both / Unsure</option>
-                                </select>
-                            </div>
-
-                            <!-- Submit Button -->
-                            <button type="submit"
-                                class="w-full rounded-xl bg-gradient-to-r from-brand-600 to-accent-two-600 px-5 py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-lg shadow-brand-600/25 hover:from-brand-700 hover:to-accent-two-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/30 transition-all duration-200 active:scale-[0.99]">
-                                Start Your Journey
-                            </button>
-
-                            <p class="text-center text-xs text-neutral-500 mt-3 flex items-center justify-center gap-1.5">
-                                <span class="material-symbols-outlined !text-sm text-accent-one-600">lock</span>
-                                Your information is 100% secure with us.
-                            </p>
-                        </form>
+                    <div
+                        class="relative overflow-hidden rounded-3xl border border-white/20 bg-white/10 p-2 shadow-2xl backdrop-blur-xs">
+                        <img src="{{ asset('images/ielts-pte-student-group.webp') }}"
+                            alt="Students preparing for IELTS and PTE at HBD Language Academy"
+                            class="h-auto w-full rounded-2xl object-cover shadow-inner transition-transform duration-700 ease-out hover:scale-[1.02]" />
                     </div>
                 </div>
 
@@ -185,7 +125,8 @@
 
                             <h2
                                 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-secondary-500 leading-[1.15]">
-                                What is <span class="bg-gradient-to-r from-brand-600 via-accent-two-600 to-accent-one-600 bg-clip-text text-transparent">IELTS?</span>
+                                What is <span
+                                    class="bg-gradient-to-r from-brand-600 via-accent-two-600 to-accent-one-600 bg-clip-text text-transparent">IELTS?</span>
                             </h2>
 
                             <p class="text-base sm:text-lg text-neutral-600 leading-relaxed">
@@ -214,7 +155,8 @@
                                     data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
                                     <div
                                         class="flex-shrink-0 w-11 h-11 rounded-xl bg-brand-100 flex items-center justify-center text-brand-700 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
-                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                            aria-hidden="true">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                 d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                                         </svg>
@@ -232,7 +174,8 @@
                                     data-aos="fade-up" data-aos-duration="800" data-aos-delay="150">
                                     <div
                                         class="flex-shrink-0 w-11 h-11 rounded-xl bg-accent-two-100 flex items-center justify-center text-accent-two-700 group-hover:bg-accent-two-600 group-hover:text-white transition-colors duration-300">
-                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                            aria-hidden="true">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                 d="M13 10V3L4 14h7v7l9-11h-7z"></path>
                                         </svg>
@@ -250,7 +193,8 @@
                                     data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
                                     <div
                                         class="flex-shrink-0 w-11 h-11 rounded-xl bg-accent-one-100 flex items-center justify-center text-accent-one-700 group-hover:bg-accent-one-600 group-hover:text-white transition-colors duration-300">
-                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                            aria-hidden="true">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                 d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z">
                                             </path>
@@ -269,7 +213,8 @@
                                     data-aos="fade-up" data-aos-duration="800" data-aos-delay="250">
                                     <div
                                         class="flex-shrink-0 w-11 h-11 rounded-xl bg-red-100 flex items-center justify-center text-red-700 group-hover:bg-red-600 group-hover:text-white transition-colors duration-300">
-                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                            aria-hidden="true">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                 d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
                                             </path>
@@ -291,7 +236,8 @@
 
                 {{-- Right Featured Media --}}
                 <div class="lg:col-span-5">
-                    <div class="relative rounded-3xl bg-gradient-to-tr from-brand-100 via-accent-two-100 to-accent-one-100 p-2 border border-neutral-200 shadow-theme-lg">
+                    <div
+                        class="relative rounded-3xl bg-gradient-to-tr from-brand-100 via-accent-two-100 to-accent-one-100 p-2 border border-neutral-200 shadow-theme-lg">
                         <div class="relative rounded-2xl overflow-hidden aspect-square">
                             <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=80"
                                 alt="Students preparing for IELTS"
@@ -323,7 +269,7 @@
         </div>
     </section>
 
- <section class="bg-white py-10 pb-16">
+    <section class="bg-white py-10 pb-16">
         <div class="max-w-7xl mx-auto space-y-12 px-4 md:px-6 lg:px-8">
 
             {{-- SECTION 1: TYPES OF IELTS TEST --}}

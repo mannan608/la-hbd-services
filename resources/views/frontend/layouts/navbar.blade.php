@@ -239,9 +239,14 @@
                     Program</label>
                 <select id="program" name="program"
                     class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
-                    <option value="ielts">IELTS Academic / General</option>
-                    <option value="pte">PTE Academic</option>
-                    <option value="both">Both / Unsure</option>
+                    <option value="" selected disabled>
+                        Select your course interest
+                    </option>
+
+                    <option value="ielts">IELTS Preparation</option>
+                    <option value="pte">PTE Preparation</option>
+                    <option value="speaking">Speaking English</option>
+                    <option value="writing_grammar">Writing & Grammar</option>
                 </select>
             </div>
 
