@@ -41,7 +41,7 @@ public function store(Request $request)
         'email'   => ['required', 'email', 'max:255'],
         'course'  => ['nullable', 'string', 'max:255'],
         'message' => ['nullable', 'string'],
-        'agree'   => ['accepted'],
+        'agree'   => ['sometimes', 'accepted'],
     ]);
 
     unset($validated['agree']);

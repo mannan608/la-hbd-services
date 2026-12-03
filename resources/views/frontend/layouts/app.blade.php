@@ -96,18 +96,28 @@
 </head>
 <body class="min-h-screen flex flex-col">
     @if (session('success'))
-        <div x-data="{ visible: true }" x-show="visible" x-transition
-            x-init="setTimeout(() => visible = false, 5000)"
-            role="status" aria-live="polite"
-            class="fixed right-4 top-24 z-[100000] flex max-w-sm items-start gap-3 rounded-xl border border-green-200 bg-white p-4 shadow-xl sm:right-6">
-            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700" aria-hidden="true">✓</span>
-            <div class="min-w-0 flex-1">
-                <p class="font-semibold text-neutral-900">Request received</p>
-                <p class="mt-0.5 text-sm text-neutral-600">{{ session('success') }}</p>
+        <div x-data="{ showModal: true }" x-show="showModal" x-transition
+            @keydown.escape.window="showModal = false"
+            class="fixed inset-0 z-[100000] flex items-center justify-center bg-black/50 p-4"
+            style="display: none" role="dialog" aria-modal="true" aria-labelledby="form-success-title">
+            <div @click.away="showModal = false"
+                class="flex w-full max-w-md flex-col items-center justify-center rounded-2xl bg-white p-8 text-center shadow-xl">
+                <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-green-100">
+                    <svg class="h-6 w-6 text-green-600" fill="none" stroke="currentColor" stroke-width="2.5"
+                        viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <h3 id="form-success-title" class="mb-2 text-xl font-bold text-neutral-900">Success!</h3>
+                <p class="mb-6 text-neutral-600">{{ session('success') }}</p>
+                <button type="button" @click="showModal = false"
+                    class="rounded-lg bg-brand-600 px-6 py-2 text-sm font-medium text-white hover:bg-brand-700">
+                    Close
+                </button>
             </div>
-            <button type="button" @click="visible = false" aria-label="Dismiss message" class="text-neutral-400 hover:text-neutral-700">×</button>
         </div>
     @endif
+
     @include('frontend.loader.global-loader')
     
     @include('frontend.layouts.navbar')
