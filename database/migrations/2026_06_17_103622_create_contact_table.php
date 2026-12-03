@@ -6,28 +6,34 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
         Schema::create('contacts', function (Blueprint $table) {
             $table->id();
+
+            // Required fields
             $table->string('name');
+            $table->string('phone', 30);
             $table->string('email');
-            $table->string('phone');
-            $table->text('message');
+
+            // Optional fields
+            $table->string('course')->nullable();
+            $table->text('message')->nullable();
+            $table->text('note')->nullable();
+
+            // Online, Offline, One-to-One, etc.
+            $table->string('schedule')->nullable();
+
+            // Website contact, course inquiry, consultation, etc.
             $table->string('form_type')->nullable();
-            $table->softDeletes();
+
             $table->timestamps();
+            $table->softDeletes();
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
-        Schema::dropIfExists('contact');
+        Schema::dropIfExists('contacts');
     }
 };
