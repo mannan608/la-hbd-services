@@ -1,23 +1,6 @@
- <form class="flex flex-col gap-4"
-     onsubmit="event.preventDefault(); alert('Course prospectus PDF has been dispatched to your email address.');">
+ <form class="flex flex-col gap-4">
 
      {{-- Form heading --}}
-
-     <div
-         class="flex flex-col items-center justify-center gap-2 border-b border-neutral-200 pb-4 sm:items-start sm:justify-start sm:gap-2">
-
-         <span class="text-center text-lg font-bold uppercase tracking-tight text-secondary-500 sm:text-left">
-             Register with Us to Take the Next Step
-         </span>
-
-         <p class="text-center text-[10px] font-bold uppercase tracking-wider text-brand-600 sm:pt-1 sm:text-left">
-             Direct dispatch to your primary inbox
-         </p>
-
-     </div>
-
-
-
      {{-- Name --}}
      <div class="flex flex-col gap-2">
 

@@ -1,5 +1,4 @@
-
-    <div x-data="{ bookingOpen: false }">
+<div x-data="{ bookingOpen: false }">
     <header class="fixed top-0 left-0 w-full z-50 border-0 bg-white backdrop-blur-md dark:bg-neutral-900/95">
 
         <nav class="max-w-7xl mx-auto px-5 lg:px-8">
@@ -66,7 +65,7 @@
                                     Coaching Classes
                                 </a>
                             </li>
-                             <li>
+                            <li>
                                 <a href="{{ route('ielts') }}"
                                     class="inline-flex items-center w-full p-2 hover:bg-gray-100 hover:text-heading rounded">
                                     Mock Tests
@@ -75,7 +74,7 @@
                             <li>
                                 <a href="{{ route('ielts') }}"
                                     class="inline-flex items-center w-full p-2 hover:bg-gray-100 hover:text-heading rounded">
-                                    What is IELTS? 
+                                    What is IELTS?
                                 </a>
                             </li>
                         </ul>
@@ -96,15 +95,16 @@
                         </svg>
                     </a>
 
-                    <div id="ptesDropdownHover" class="z-10 hidden top-full left-0 bg-white rounded-md shadow-lg max-w-150 w-50">
-                       <ul class="p-2 text-xs text-body font-medium" aria-labelledby="ptesDropdownHover">
+                    <div id="ptesDropdownHover"
+                        class="z-10 hidden top-full left-0 bg-white rounded-md shadow-lg max-w-150 w-50">
+                        <ul class="p-2 text-xs text-body font-medium" aria-labelledby="ptesDropdownHover">
                             <li>
                                 <a href="{{ route('pte') }}"
                                     class="inline-flex items-center w-full p-2 hover:bg-gray-100 hover:text-heading rounded">
                                     Coaching Classes
                                 </a>
                             </li>
-                             <li>
+                            <li>
                                 <a href="{{ route('pte') }}"
                                     class="inline-flex items-center w-full p-2 hover:bg-gray-100 hover:text-heading rounded">
                                     Mock Tests
@@ -162,12 +162,21 @@
         <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 shadow-lg">
 
             <div class="flex flex-col px-6 py-5 space-y-3 text-base font-medium">
-                <a href="{{ route('about') }}" class="{{ request()->routeIs('about') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">About Us</a>
-                <a href="{{ route('ielts') }}" class="{{ request()->routeIs('ielts') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">IELTS</a>
-                <a href="{{ route('pte') }}" class="{{ request()->routeIs('pte') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">PTE</a>
-                <a href="#" class="{{ request()->routeIs('patners') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">Online Programs</a>
-                <a href="{{ route('blogs') }}" class="{{ request()->routeIs('blogs') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">Blogs</a>
-                <a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">Contact Us</a>
+                <a href="{{ route('about') }}"
+                    class="{{ request()->routeIs('about') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">About
+                    Us</a>
+                <a href="{{ route('ielts') }}"
+                    class="{{ request()->routeIs('ielts') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">IELTS</a>
+                <a href="{{ route('pte') }}"
+                    class="{{ request()->routeIs('pte') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">PTE</a>
+                <a href="#"
+                    class="{{ request()->routeIs('patners') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">Online
+                    Programs</a>
+                <a href="{{ route('blogs') }}"
+                    class="{{ request()->routeIs('blogs') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">Blogs</a>
+                <a href="{{ route('contact') }}"
+                    class="{{ request()->routeIs('contact') ? 'text-neutral-600 font-medium' : 'text-neutral-600' }}">Contact
+                    Us</a>
 
                 <div class="flex items-center justify-between mt-6">
                     <button type="button" @click="bookingOpen = true"
@@ -181,29 +190,92 @@
     <x-ui.modal x-model="bookingOpen" :is-open="$errors->any()" class="max-w-xl p-6 sm:p-8">
         <form action="{{ route('contact.store') }}" method="POST" class="space-y-5">
             @csrf
-           
-                 @include('frontend.pages.form.booking-form')         
+
+            <!-- Form Header -->
+            <div class="mb-6 border-b border-neutral-200 pb-4">
+                <h3 class="text-xl font-extrabold text-secondary-500">Begin Your IELTS &amp; PTE Success Journey
+                </h3>
+                <p class="text-xs font-medium text-brand-600 mt-1">Fill out the form below and we will reach out
+                    within 24 hours.</p>
+            </div>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <!-- Full Name -->
+                <div>
+                    <label for="name"
+                        class="block text-xs font-bold text-neutral-800 uppercase tracking-wider mb-1.5">Full
+                        Name *</label>
+                    <input type="text" id="name" name="name" autocomplete="name" placeholder="John Doe"
+                        required
+                        class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 placeholder-neutral-400 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
+                </div>
+
+                <!-- Email -->
+                <div>
+                    <label for="email"
+                        class="block text-xs font-bold text-neutral-800 uppercase tracking-wider mb-1.5">Email
+                        Address *</label>
+                    <input type="email" id="email" name="email" autocomplete="email" autocorrect="off"
+                        autocapitalize="none" spellcheck="false" placeholder="john@example.com" required
+                        class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 placeholder-neutral-400 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
+                </div>
+            </div>
+
+
+
+            <!-- Phone Number -->
+            <div>
+                <label for="phone"
+                    class="block text-xs font-bold text-neutral-800 uppercase tracking-wider mb-1.5">Phone
+                    Number *</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel"
+                    placeholder="+880 1978-855506" required
+                    class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 placeholder-neutral-400 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
+            </div>
+
+            <!-- Program Selection -->
+            <div>
+                <label for="program"
+                    class="block text-xs font-bold text-neutral-800 uppercase tracking-wider mb-1.5">Select
+                    Program</label>
+                <select id="program" name="program"
+                    class="w-full rounded-xl border border-neutral-300 bg-neutral-25 px-4 py-2.5 text-sm text-neutral-900 focus-visible:border-brand-500 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 transition">
+                    <option value="ielts">IELTS Academic / General</option>
+                    <option value="pte">PTE Academic</option>
+                    <option value="both">Both / Unsure</option>
+                </select>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit"
+                class="w-full rounded-xl bg-gradient-to-r from-brand-600 to-accent-two-600 px-5 py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-lg shadow-brand-600/25 hover:from-brand-700 hover:to-accent-two-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/30 transition-all duration-200 active:scale-[0.99]">
+                Start Your Journey
+            </button>
+
+            <p class="text-center text-xs text-neutral-500 flex items-center justify-center gap-1.5">
+                <span class="material-symbols-outlined !text-sm text-accent-one-600">lock</span>
+                Your information is 100% secure with us.
+            </p>
         </form>
     </x-ui.modal>
-    </div>
-    <script>
-        const menuBtn = document.getElementById('menuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
+</div>
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
 
-        const openIcon = document.getElementById('menuOpenIcon');
-        const closeIcon = document.getElementById('menuCloseIcon');
+    const openIcon = document.getElementById('menuOpenIcon');
+    const closeIcon = document.getElementById('menuCloseIcon');
 
-        menuBtn.addEventListener('click', () => {
+    menuBtn.addEventListener('click', () => {
 
-            mobileMenu.classList.toggle('hidden');
+        mobileMenu.classList.toggle('hidden');
 
-            if (mobileMenu.classList.contains('hidden')) {
-                openIcon.classList.remove('hidden');
-                closeIcon.classList.add('hidden');
-            } else {
-                openIcon.classList.add('hidden');
-                closeIcon.classList.remove('hidden');
-            }
+        if (mobileMenu.classList.contains('hidden')) {
+            openIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+        } else {
+            openIcon.classList.add('hidden');
+            closeIcon.classList.remove('hidden');
+        }
 
-        });
-    </script>
+    });
+</script>

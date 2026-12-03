@@ -672,4 +672,16 @@
 
         </div>
     </section>
+    <section id="prospectus"
+        class="relative overflow-hidden bg-gradient-to-b from-white via-brand-25/80 to-accent-two-25/60 pb-12 md:pb-16 lg:pb-20">
+        <div class="pointer-events-none absolute -right-24 top-16 h-80 w-80 rounded-full bg-red-100/40 blur-3xl"></div>
+        <div class="pointer-events-none absolute -left-24 bottom-12 h-80 w-80 rounded-full bg-accent-one-100/50 blur-3xl">
+        </div>
+
+        <div class="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+
+            {{--  STUDENT PROSPECT SECTION --}}
+            @include('frontend.pages.home.section.prospect')
+        </div>
+    </section>
 @endsection
